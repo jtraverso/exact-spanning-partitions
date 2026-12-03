@@ -4,7 +4,7 @@
   "date": "2026-12-03",
   "title": {
     "en": "Exact spanning path and cycle partitions in dense vertex-transitive graphs",
-    "es": "Particiones generadoras exactas en caminos y ciclos en grafos densos vértice-transitivos"
+    "es": "Particiones de grafos vértice-transitivos densos en caminos y ciclos de órdenes prescritos"
   },
   "author": {
     "name": "Juan Pablo Traverso Gianini",

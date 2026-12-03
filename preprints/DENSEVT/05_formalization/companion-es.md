@@ -1,4 +1,4 @@
-# Suplemento formal de Particiones generadoras exactas en caminos y ciclos en grafos densos vértice-transitivos
+# Suplemento formal de Particiones de grafos vértice-transitivos densos en caminos y ciclos de órdenes prescritos
 
 **Juan Pablo Traverso Gianini**  
 Investigador independiente, Santiago, Chile  
