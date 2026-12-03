@@ -1,0 +1,53 @@
+name: SL-A13 edge-fault remark
+on:
+  push:
+    branches: [sl-a13-x06-v13-edge-audit]
+    paths:
+      - '.github/workflows/sl-a13-edge-remark.yml'
+      - 'private-drafts/dense-vt-spanning-linkage/formal/**'
+      - 'private-drafts/dense-vt-spanning-linkage/review-examples/**'
+permissions:
+  contents: read
+jobs:
+  kernel:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    defaults:
+      run:
+        working-directory: private-drafts/dense-vt-spanning-linkage/formal
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: private-drafts/dense-vt-spanning-linkage
+          persist-credentials: false
+      - name: Resolve stable Lean and pinned mathlib
+        run: |
+          set -euo pipefail
+          test "$RUNNER_ENVIRONMENT" = github-hosted
+          sudo rm -rf /usr/local/lib/android/sdk /usr/share/dotnet
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          export PATH="$HOME/.elan/bin:$PATH"
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          lean --version | tee "$RUNNER_TEMP/toolchain.txt"
+          grep -F 'version 4.35.0,' "$RUNNER_TEMP/toolchain.txt"
+          lake exe cache get
+          test "$(git -C .lake/packages/mathlib rev-parse HEAD)" = 56a005855ea17e0b0958f73ec801ae140b0a1679
+          find "${XDG_CACHE_HOME:-$HOME/.cache}/mathlib" -maxdepth 1 -type f -name '*.ltar' -delete
+      - name: Restore reviewed project modules
+        uses: actions/cache@v4
+        with:
+          path: private-drafts/dense-vt-spanning-linkage/formal/.lake/build
+          key: sl-a13-stable-435-modules-${{ github.sha }}
+          restore-keys: sl-a13-stable-435-modules-
+      - name: Verify the new edge-only obstruction
+        run: |
+          set -euo pipefail
+          lake build SL_ReviewFaultObstruction
+          lake env lean ../review-examples/SL_EdgeFaultRemark.lean | tee "$RUNNER_TEMP/edge-fault-axioms.txt"
+          python3 check_axioms.py ../review-examples/SL_EdgeFaultRemark.lean "$RUNNER_TEMP/edge-fault-axioms.txt"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: edge-fault-kernel-evidence
+          path: |
+            ${{ runner.temp }}/toolchain.txt
+            ${{ runner.temp }}/edge-fault-axioms.txt

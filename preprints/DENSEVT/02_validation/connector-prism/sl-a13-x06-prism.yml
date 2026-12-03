@@ -1,0 +1,39 @@
+name: SL-A13 connector example
+on:
+  push:
+    branches: [sl-a13-x06-draft-1-2]
+    paths:
+      - '.github/workflows/sl-a13-x06-prism.yml'
+      - 'private-drafts/dense-vt-spanning-linkage/review-examples/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  example:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    defaults:
+      run:
+        working-directory: private-drafts/dense-vt-spanning-linkage/formal
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install pinned stable Lean and Mathlib
+        run: |
+          set -euo pipefail
+          test "$RUNNER_ENVIRONMENT" = github-hosted
+          sudo rm -rf /usr/local/lib/android/sdk /usr/share/dotnet
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          export PATH="$HOME/.elan/bin:$PATH"
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          lean --version
+          lake exe cache get
+          test "$(git -C .lake/packages/mathlib rev-parse HEAD)" = 56a005855ea17e0b0958f73ec801ae140b0a1679
+      - name: Check the matching cut in the clique prism
+        run: |
+          set -euo pipefail
+          lake env lean ../review-examples/ConnectorPrism.lean | tee "$RUNNER_TEMP/prism.txt"
+          python3 check_axioms.py ../review-examples/ConnectorPrism.lean "$RUNNER_TEMP/prism.txt"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: connector-example
+          path: ${{ runner.temp }}/prism.txt

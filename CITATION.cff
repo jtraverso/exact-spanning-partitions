@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite the preprint when using the manuscript, companion or accompanying code."
+type: software
+title: "Exact spanning path and cycle partitions in dense vertex-transitive graphs: manuscript and Lean companion"
+version: "1.0"
+repository-code: "https://github.com/jtraverso/exact-spanning-partitions"
+license:
+  - CC-BY-4.0
+  - Apache-2.0
+authors:
+  - family-names: "Traverso Gianini"
+    given-names: "Juan Pablo"
+    orcid: "https://orcid.org/0009-0003-6068-4096"
+preferred-citation:
+  doi: "10.5281/zenodo.24787861"
+  type: unpublished
+  title: "Exact spanning path and cycle partitions in dense vertex-transitive graphs"
+  authors:
+    - family-names: "Traverso Gianini"
+      given-names: "Juan Pablo"
+      orcid: "https://orcid.org/0009-0003-6068-4096"
+  year: 2026
+  version: "1.0"

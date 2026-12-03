@@ -1,0 +1,2156 @@
+Resolving dependencies
+Building SL_ReviewChallenge
+✔ [9047/9049] Built SL_Challenge (9.0s)
+⚠ [9048/9049] Built SL_ReviewChallenge (3.1s)
+warning: SL_ReviewChallenge.lean:103:8: declaration uses `sorry`
+warning: SL_ReviewChallenge.lean:105:8: declaration uses `sorry`
+warning: SL_ReviewChallenge.lean:107:8: declaration uses `sorry`
+warning: SL_ReviewChallenge.lean:109:8: declaration uses `sorry`
+warning: SL_ReviewChallenge.lean:111:8: declaration uses `sorry`
+warning: SL_ReviewChallenge.lean:113:8: declaration uses `sorry`
+warning: SL_ReviewChallenge.lean:123:8: declaration uses `sorry`
+warning: SL_ReviewChallenge.lean:131:8: declaration uses `sorry`
+warning: SL_ReviewChallenge.lean:135:8: declaration uses `sorry`
+warning: SL_ReviewChallenge.lean:140:8: declaration uses `sorry`
+warning: SL_ReviewChallenge.lean:145:8: declaration uses `sorry`
+warning: SL_ReviewChallenge.lean:147:8: declaration uses `sorry`
+warning: SL_ReviewChallenge.lean:152:8: declaration uses `sorry`
+warning: SL_ReviewChallenge.lean:157:8: declaration uses `sorry`
+warning: SL_ReviewChallenge.lean:165:8: declaration uses `sorry`
+Build completed successfully (9049 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, DenseVTSpanning.e12d_proof, DenseVTSpanning.e17_proof, DenseVTSpanning.e18Upper_proof, DenseVTSpanning.e18Lower_proof, DenseVTSpanning.x06_anchored, DenseVTSpanning.anchorPhysical_exact_gaps, DenseVTSpanning.x06_short_odd_gaps_impossible, DenseVTSpanning.one_spanning_cycle_of_routes, DenseVTSpanning.slA13_hamiltonian_five_sixths, DenseVTSpanning.review_global_fault_budget, DenseVTSpanning.review_uniform, DenseVTSpanning.review_hamiltonian_all_orders, DenseVTSpanning.review_isolated_survivor_obstruction, DenseVTSpanning.review_neighborhood_cycle_obstruction, DenseVTSpanning.review_linear_fault_obstruction, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from SL_ReviewChallenge
+Building SL_ReviewSolution
+✔ [9046/9052] Built SL_Hall (1.5s)
+✔ [9047/9059] Built SL_TerminalShifts (1.1s)
+✔ [9048/9062] Built SL_F03Statements (6.3s)
+⚠ [9049/9062] Built SL_CutRectangle (6.1s)
+warning: SL_CutRectangle.lean:47:8: automatically included section variable(s) unused in theorem `_private.SL_CutRectangle.0.DenseVTSpanning.rectangle_rows`:
+  [DecidableEq U]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq U] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9050/9063] Built SL_RestoreShiftedVisits (4.4s)
+warning: SL_RestoreShiftedVisits.lean:39:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SL_RestoreShiftedVisits.lean:44:19: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SL_RestoreShiftedVisits.lean:50:20: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✔ [9051/9063] Built SL_ReviewSolutionInterface (4.1s)
+⚠ [9052/9065] Built SL_RectangleRestriction (4.8s)
+warning: SL_RectangleRestriction.lean:31:8: automatically included section variable(s) unused in theorem `_private.SL_RectangleRestriction.0.DenseVTSpanning.rows_eq`:
+  [DecidableEq U]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq U] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SL_RectangleRestriction.lean:68:18: This simp argument is unused:
+  nsmul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [live]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SL_RectangleRestriction.lean:127:51: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SL_RectangleRestriction.lean:127:51: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [9053/9065] Built SL_RobustGrowth (5.1s)
+⚠ [9054/9066] Built SL_PairedShiftedLinkage (9.0s)
+warning: SL_PairedShiftedLinkage.lean:134:21: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SL_PairedShiftedLinkage.lean:134:32: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SL_PairedShiftedLinkage.lean:136:21: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SL_PairedShiftedLinkage.lean:136:32: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: SL_PairedShiftedLinkage.lean:138:21: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: SL_PairedShiftedLinkage.lean:138:32: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SL_PairedShiftedLinkage.lean:140:21: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: SL_PairedShiftedLinkage.lean:140:32: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: SL_PairedShiftedLinkage.lean:144:21: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SL_PairedShiftedLinkage.lean:146:21: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: SL_PairedShiftedLinkage.lean:179:18: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SL_PairedShiftedLinkage.lean:180:18: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [9055/9066] Built SL_LadderEndpoints (6.3s)
+warning: SL_LadderEndpoints.lean:85:38: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [W, List.toFinset_card_of_nodup hnd, hlen' L, hlen]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: SL_LadderEndpoints.lean:126:8: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [hu', hv'.2, hv'.1.symm, hnd]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: SL_LadderEndpoints.lean:121:77: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SL_LadderEndpoints.lean:121:77: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9056/9066] Built SL_RobustRouteLayers (5.7s)
+warning: SL_RobustRouteLayers.lean:20:8: automatically included section variable(s) unused in theorem `_private.SL_RobustRouteLayers.0.DenseVTSpanning.layer_subset`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SL_RobustRouteLayers.lean:24:64: Variable name `hX` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hX
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9057/9066] Built SL_ResidualCycleAssignment (4.7s)
+warning: SL_ResidualCycleAssignment.lean:19:8: automatically included section variable(s) unused in theorem `_private.SL_ResidualCycleAssignment.0.DenseVTSpanning.residualCycle_eq_of_mem`:
+  [Fintype U]
+  [DecidableEq U]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype U] [DecidableEq U] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SL_ResidualCycleAssignment.lean:70:0: automatically included section variable(s) unused in theorem `DenseVTSpanning.residualFactorCycle_open`:
+  [Fintype U]
+  [DecidableEq U]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype U] [DecidableEq U] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9058/9069] Built SL_LadderOrder (4.3s)
+warning: SL_LadderOrder.lean:72:4: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [L]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+✔ [9059/9074] Built SL_PrefactorSwitch (4.3s)
+✔ [9060/9074] Built SL_RobustShortRoutes (4.5s)
+⚠ [9061/9075] Built SL_PrefactorCycles (4.7s)
+warning: SL_PrefactorCycles.lean:20:0: automatically included section variable(s) unused in theorem `DenseVTSpanning.prefactorEnds_card`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SL_PrefactorCycles.lean:32:8: automatically included section variable(s) unused in theorem `_private.SL_PrefactorCycles.0.DenseVTSpanning.pow_in`:
+  [DecidableEq V]
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SL_PrefactorCycles.lean:75:10: Unused tactic linter: `change (prefactorSwitch x w p).symm w = p.symm x` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_PrefactorCycles.lean:105:0: automatically included section variable(s) unused in theorem `DenseVTSpanning.guardedSteps_preserve_prefix`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9062/9075] Built SL_PrefactorGrowth (5.7s)
+warning: SL_PrefactorGrowth.lean:54:22: This simp argument is unused:
+  nsmul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [9063/9075] Built SL_RectangleMatching (4.7s)
+✔ [9064/9075] Built SL_DisjointShortRoutes (4.3s)
+✔ [9065/9075] Built SL_RungCycle (4.4s)
+✔ [9066/9075] Built SL_PrescribedFactor (5.2s)
+⚠ [9067/9075] Built SL_RungBudget (3.9s)
+warning: SL_RungBudget.lean:38:53: This simp argument is unused:
+  ih
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [List.flatMap_cons, hlen, Nat.succ_mul, Nat.add_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9068/9075] Built SL_PhysicalLadders (5.1s)
+warning: SL_PhysicalLadders.lean:112:38: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SL_PhysicalLadders.lean:113:38: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: SL_PhysicalLadders.lean:123:40: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SL_PhysicalLadders.lean:124:40: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [9069/9075] Built SL_LadderSwitch (4.4s)
+warning: SL_LadderSwitch.lean:58:32: This simp argument is unused:
+  Nat.add_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [switchedLadderBodies]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SL_LadderSwitch.lean:62:8: automatically included section variable(s) unused in theorem `_private.SL_LadderSwitch.0.DenseVTSpanning.wrap_path`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SL_LadderSwitch.lean:166:39: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+✔ [9070/9075] Built SL_LongCycleFactor (4.6s)
+⚠ [9071/9076] Built SL_LadderRungData (6.9s)
+warning: SL_LadderRungData.lean:43:30: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SL_LadderRungData.lean:47:30: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: SL_LadderRungData.lean:54:69: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: SL_LadderRungData.lean:54:65: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_LadderRungData.lean:54:69: Unused tactic linter: `omega` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_LadderRungData.lean:62:66: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SL_LadderRungData.lean:62:66: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_LadderRungData.lean:67:49: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SL_LadderRungData.lean:67:49: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_LadderRungData.lean:80:50: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SL_LadderRungData.lean:80:50: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_LadderRungData.lean:153:8: automatically included section variable(s) unused in theorem `_private.SL_LadderRungData.0.DenseVTSpanning.tags_nodup`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SL_LadderRungData.lean:176:8: automatically included section variable(s) unused in theorem `_private.SL_LadderRungData.0.DenseVTSpanning.tag_owner`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [9072/9080] Built SL_ResidualPhysicalFactor (6.7s)
+⚠ [9073/9080] Built SL_AbsorbResidualPaths (4.5s)
+warning: SL_AbsorbResidualPaths.lean:50:26: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: SL_AbsorbResidualPaths.lean:55:18: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SL_AbsorbResidualPaths.lean:55:4: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp only [E, dif_pos hh, hsel]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: SL_AbsorbResidualPaths.lean:60:77: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SL_AbsorbResidualPaths.lean:62:8: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [E, hl] at hv
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: SL_AbsorbResidualPaths.lean:83:22: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [9074/9080] Built SL_Permutation (6.4s)
+warning: SL_Permutation.lean:26:8: automatically included section variable(s) unused in theorem `_private.SL_Permutation.0.DenseVTSpanning.PermutationSampling.pin_at`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SL_Permutation.lean:211:4: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: SL_Permutation.lean:211:4: Unused tactic linter: `convert hind s 0 using 1 <;> unfold avoidCount allCount <;> congr 1 <;>
+  exact card_for_pin_instances` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_Permutation.lean:236:14: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: SL_Permutation.lean:246:14: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✔ [9075/9084] Built SL_ResidualPorts (4.1s)
+⚠ [9076/9084] Built SL_WithoutReplacement (4.4s)
+warning: SL_WithoutReplacement.lean:30:8: automatically included section variable(s) unused in theorem `_private.SL_WithoutReplacement.0.DenseVTSpanning.sampledProduct_swap_fixed`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SL_WithoutReplacement.lean:128:40: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SL_WithoutReplacement.lean:128:40: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9077/9084] Built SL_RectangleWitness (5.0s)
+warning: SL_RectangleWitness.lean:28:22: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: SL_RectangleWitness.lean:28:18: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_RectangleWitness.lean:28:22: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_RectangleWitness.lean:58:42: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: SL_RectangleWitness.lean:58:38: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_RectangleWitness.lean:58:42: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_RectangleWitness.lean:130:29: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: SL_RectangleWitness.lean:130:25: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_RectangleWitness.lean:130:29: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9078/9087] Built SL_RectangleReconstruction (6.7s)
+warning: SL_RectangleReconstruction.lean:33:0: automatically included section variable(s) unused in theorem `DenseVTSpanning.witness_ranked_rectangle_bound`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SL_RectangleReconstruction.lean:75:29: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: SL_RectangleReconstruction.lean:85:48: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: SL_RectangleReconstruction.lean:75:25: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_RectangleReconstruction.lean:75:29: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_RectangleReconstruction.lean:85:44: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_RectangleReconstruction.lean:85:48: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_RectangleReconstruction.lean:133:74: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SL_RectangleReconstruction.lean:133:74: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9079/9089] Built SL_FiniteTails (5.6s)
+warning: SL_FiniteTails.lean:14:8: automatically included section variable(s) unused in theorem `_private.SL_FiniteTails.0.DenseVTSpanning.mean_mono`:
+  [DecidableEq V]
+  [Nonempty V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] [Nonempty V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SL_FiniteTails.lean:18:8: automatically included section variable(s) unused in theorem `_private.SL_FiniteTails.0.DenseVTSpanning.mean_affine`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SL_FiniteTails.lean:24:22: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: SL_FiniteTails.lean:24:18: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_FiniteTails.lean:24:22: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_FiniteTails.lean:79:21: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SL_FiniteTails.lean:79:35: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SL_FiniteTails.lean:79:21: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_FiniteTails.lean:79:35: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_FiniteTails.lean:81:41: Variable name `hz` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hz
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SL_FiniteTails.lean:120:21: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SL_FiniteTails.lean:120:37: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SL_FiniteTails.lean:120:21: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_FiniteTails.lean:120:37: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9080/9089] Built SL_RankedWitness (5.5s)
+warning: SL_RankedWitness.lean:105:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SL_RankedWitness.lean:153:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9081/9089] Built SL_RectangleIndicators (4.1s)
+warning: SL_RectangleIndicators.lean:16:0: automatically included section variable(s) unused in theorem `DenseVTSpanning.masked_position_sum`:
+  [Fintype V]
+  [Nonempty V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [Nonempty V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SL_RectangleIndicators.lean:30:8: automatically included section variable(s) unused in theorem `_private.SL_RectangleIndicators.0.DenseVTSpanning.masked_population_mean`:
+  [Nonempty V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SL_RectangleIndicators.lean:72:0: automatically included section variable(s) unused in theorem `DenseVTSpanning.rectangle_row_mean_unit`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [9082/9096] Built SL_PinnedSampling (4.2s)
+⚠ [9083/9096] Built SL_ConditionalPermutation (3.8s)
+warning: SL_ConditionalPermutation.lean:42:0: automatically included section variable(s) unused in theorem `DenseVTSpanning.PermutationSampling.conditionalPermutation_apply`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SL_ConditionalPermutation.lean:53:0: automatically included section variable(s) unused in theorem `DenseVTSpanning.PermutationSampling.conditionalPermutation_symm_fixed`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [9084/9098] Built SL_PinCoarsening (4.0s)
+⚠ [9085/9098] Built SL_BlockAssignments (4.0s)
+warning: SL_BlockAssignments.lean:27:0: automatically included section variable(s) unused in theorem `DenseVTSpanning.PermutationSampling.agrees_blockRepresentative_iff`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SL_BlockAssignments.lean:40:0: automatically included section variable(s) unused in theorem `DenseVTSpanning.PermutationSampling.blockValues_restriction`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SL_BlockAssignments.lean:180:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [9086/9098] Built SL_IncludedPosition (4.5s)
+⚠ [9087/9098] Built SL_AdaptiveDegrees (5.9s)
+warning: SL_AdaptiveDegrees.lean:151:11: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SL_AdaptiveDegrees.lean:151:11: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9088/9098] Built SL_RectanglePositions (5.6s)
+warning: SL_RectanglePositions.lean:103:47: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [RectanglePosition, pow_add, pow_two, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SL_RectanglePositions.lean:103:65: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [RectanglePosition, pow_add, pow_two, Fintype.card_fun]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [9089/9098] Built SL_PositionUnion (3.7s)
+⚠ [9090/9105] Built SL_AdaptiveWitness (6.3s)
+warning: SL_AdaptiveWitness.lean:152:0: automatically included section variable(s) unused in theorem `DenseVTSpanning.PermutationSampling.witnessPins_card`:
+  [Fintype V]
+  [LinearOrder V]
+  [Nonempty V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [LinearOrder V] [Nonempty V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SL_AdaptiveWitness.lean:158:8: automatically included section variable(s) unused in theorem `_private.SL_AdaptiveWitness.0.DenseVTSpanning.PermutationSampling.indicatorMean`:
+  [LinearOrder V]
+  [Nonempty V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder V] [Nonempty V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SL_AdaptiveWitness.lean:165:8: automatically included section variable(s) unused in theorem `_private.SL_AdaptiveWitness.0.DenseVTSpanning.PermutationSampling.indicatorSam`:
+  [Fintype V]
+  [LinearOrder V]
+  [Nonempty V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [LinearOrder V] [Nonempty V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SL_AdaptiveWitness.lean:214:41: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: SL_AdaptiveWitness.lean:216:21: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: SL_AdaptiveWitness.lean:218:59: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [I, pow_succ, Nat.mul_comm, Nat.mul_left_comm, Nat.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SL_AdaptiveWitness.lean:218:101: This simp argument is unused:
+  Nat.mul_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [I, Fintype.card_fun, pow_succ, Nat.mul_comm, Nat.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9091/9105] Built SL_FreePoolRectangles (4.7s)
+warning: SL_FreePoolRectangles.lean:17:0: automatically included section variable(s) unused in theorem `DenseVTSpanning.incidenceMatrix_unit`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SL_FreePoolRectangles.lean:23:0: automatically included section variable(s) unused in theorem `DenseVTSpanning.weighted_incidence_card`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [9092/9105] Built SL_BlockUniform (5.0s)
+⚠ [9093/9105] Built SL_PositionWeights (4.2s)
+warning: SL_PositionWeights.lean:17:0: automatically included section variable(s) unused in theorem `DenseVTSpanning.PermutationSampling.positionPins_card`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SL_PositionWeights.lean:26:0: automatically included section variable(s) unused in theorem `DenseVTSpanning.PermutationSampling.position_mark_stable`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9094/9106] Built SL_FreePoolDegrees (4.4s)
+warning: SL_FreePoolDegrees.lean:67:0: automatically included section variable(s) unused in theorem `DenseVTSpanning.physical_pool_degree_mean`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9095/9106] Built SL_HamiltonScale (8.1s)
+warning: SL_HamiltonScale.lean:193:50: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SL_HamiltonScale.lean:193:50: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9096/9110] Built SL_RankedComparisonTails (4.7s)
+warning: SL_RankedComparisonTails.lean:106:15: This simp argument is unused:
+  PositionComparisons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [sizeOK, rowOK, massOK, hw, W, s, A, B, u, x, Finset.card_image_of_injective S p.injective]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SL_RankedComparisonTails.lean:107:6: This simp argument is unused:
+  Finset.card_image_of_injective S p.injective
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [PositionComparisons, sizeOK, rowOK, massOK, hw, W, s, A, B, u, x]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9097/9113] Built SL_RectangleInclusion (3.9s)
+warning: SL_RectangleInclusion.lean:23:0: automatically included section variable(s) unused in theorem `DenseVTSpanning.PermutationSampling.uniform_inclusion_eq_pinned_sample`:
+  [Nonempty V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9098/9115] Built SL_LastPairLinkage (4.0s)
+warning: SL_LastPairLinkage.lean:15:0: automatically included section variable(s) unused in theorem `DenseVTSpanning.cycle_start_at_mark`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SL_LastPairLinkage.lean:62:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: SL_LastPairLinkage.lean:48:8: automatically included section variable(s) unused in theorem `_private.SL_LastPairLinkage.0.DenseVTSpanning.split_mark_chain`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SL_LastPairLinkage.lean:85:18: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✔ [9099/9115] Built SL_PhysicalSheets (3.9s)
+✔ [9100/9117] Built SL_JointLayerGood (3.8s)
+⚠ [9101/9117] Built SL_SixthLinkageScale (5.1s)
+warning: SL_SixthLinkageScale.lean:31:72: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: SL_SixthLinkageScale.lean:37:51: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: SL_SixthLinkageScale.lean:42:60: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: SL_SixthLinkageScale.lean:38:69: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SL_SixthLinkageScale.lean:31:68: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_SixthLinkageScale.lean:31:72: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_SixthLinkageScale.lean:37:47: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_SixthLinkageScale.lean:37:51: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_SixthLinkageScale.lean:38:69: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_SixthLinkageScale.lean:42:56: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_SixthLinkageScale.lean:42:60: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9102/9118] Built SL_LinkageScale (5.4s)
+warning: SL_LinkageScale.lean:22:60: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: SL_LinkageScale.lean:22:56: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_LinkageScale.lean:22:60: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_LinkageScale.lean:49:32: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SL_LinkageScale.lean:66:44: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: SL_LinkageScale.lean:73:38: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SL_LinkageScale.lean:66:40: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_LinkageScale.lean:66:44: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_LinkageScale.lean:73:38: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9103/9118] Built SL_MatchedFreePool (4.3s)
+warning: SL_MatchedFreePool.lean:20:0: automatically included section variable(s) unused in theorem `DenseVTSpanning.freePairPool_endpoints`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SL_MatchedFreePool.lean:23:0: automatically included section variable(s) unused in theorem `DenseVTSpanning.restrictedPool_image`:
+  [Fintype I]
+  [DecidableEq I]
+  [DecidableEq W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] [DecidableEq W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9104/9118] Built SL_PhysicalLayerSource (4.4s)
+warning: SL_PhysicalLayerSource.lean:30:29: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SL_PhysicalLayerSource.lean:30:39: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SL_PhysicalLayerSource.lean:31:29: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: SL_PhysicalLayerSource.lean:31:39: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: SL_PhysicalLayerSource.lean:33:8: automatically included section variable(s) unused in theorem `_private.SL_PhysicalLayerSource.0.DenseVTSpanning.pool_oriented_unit`:
+  [Fintype I]
+  [LinearOrder I]
+  [Nonempty I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [LinearOrder I] [Nonempty I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SL_PhysicalLayerSource.lean:40:8: automatically included section variable(s) unused in theorem `_private.SL_PhysicalLayerSource.0.DenseVTSpanning.pool_oriented_means`:
+  [LinearOrder I]
+  [Nonempty I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder I] [Nonempty I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SL_PhysicalLayerSource.lean:52:8: automatically included section variable(s) unused in theorem `_private.SL_PhysicalLayerSource.0.DenseVTSpanning.room_cost`:
+  [LinearOrder I]
+  [Nonempty I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder I] [Nonempty I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9105/9118] Built SL_DecodeLayer (3.9s)
+warning: SL_DecodeLayer.lean:40:0: automatically included section variable(s) unused in theorem `DenseVTSpanning.degreeRange_iff_neighbor_count`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [9106/9118] Built SL_RectangleAnchors (5.1s)
+⚠ [9107/9118] Built SL_ProtectedPairTerminals (4.6s)
+warning: SL_ProtectedPairTerminals.lean:33:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9108/9121] Built SL_MatchingDiagonal (3.6s)
+warning: SL_MatchingDiagonal.lean:20:30: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [9109/9121] Built SL_ProjectedLayerCertificate (4.1s)
+warning: SL_ProjectedLayerCertificate.lean:27:70: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: SL_ProjectedLayerCertificate.lean:27:66: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_ProjectedLayerCertificate.lean:27:70: Unused tactic linter: `rfl` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [9110/9121] Built SL_ContractedRectangle (5.1s)
+✔ [9111/9121] Built SL_PairedRouteDecode (4.4s)
+✔ [9112/9122] Built SL_ProjectedShortRoute (4.8s)
+⚠ [9113/9122] Built SL_PairedPhysicalDecode (3.9s)
+warning: SL_PairedPhysicalDecode.lean:16:0: automatically included section variable(s) unused in theorem `DenseVTSpanning.paired_cross_good_edge`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9114/9122] Built SL_RectangleHamilton (4.8s)
+warning: SL_RectangleHamilton.lean:52:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9115/9122] Built SL_SheetCutCount (3.8s)
+warning: SL_SheetCutCount.lean:36:29: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: SL_SheetCutCount.lean:42:49: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: SL_SheetCutCount.lean:51:26: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: SL_SheetCutCount.lean:54:28: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+⚠ [9116/9125] Built SL_PairedPathPartition (4.1s)
+warning: SL_PairedPathPartition.lean:80:38: This simp argument is unused:
+  List.append_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [P, C, List.flatMap_append]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SL_PairedPathPartition.lean:82:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SL_PairedPathPartition.lean:82:57: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [9117/9125] Built SL_LocalHamilton (4.0s)
+✔ [9118/9125] Built SL_SeparatorAtoms (5.8s)
+⚠ [9119/9128] Built SL_OrbitBoundary (5.7s)
+warning: SL_OrbitBoundary.lean:12:8: automatically included section variable(s) unused in theorem `_private.SL_OrbitBoundary.0.DenseVTSpanning.cutRows`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SL_OrbitBoundary.lean:17:8: automatically included section variable(s) unused in theorem `_private.SL_OrbitBoundary.0.DenseVTSpanning.cutTranspose`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [9120/9128] Built SL_AtomConnectivity (4.2s)
+⚠ [9121/9130] Built SL_LocalSpanningLinkage (7.6s)
+warning: SL_LocalSpanningLinkage.lean:35:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SL_LocalSpanningLinkage.lean:72:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9122/9130] Built SL_OrbitBlocks (4.0s)
+warning: SL_OrbitBlocks.lean:60:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [9123/9130] Built SL_UniformLinkage (4.4s)
+⚠ [9124/9130] Built SL_ExpanderSeed (6.7s)
+warning: SL_ExpanderSeed.lean:25:0: automatically included section variable(s) unused in theorem `DenseVTSpanning.seedDegree_eq_card`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SL_ExpanderSeed.lean:32:0: automatically included section variable(s) unused in theorem `DenseVTSpanning.seedMass_eq_card`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SL_ExpanderSeed.lean:40:8: automatically included section variable(s) unused in theorem `_private.SL_ExpanderSeed.0.DenseVTSpanning.seedMass_symm`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [9125/9133] Built SL_OrbitComponents (4.2s)
+✔ [9126/9133] Built SL_OrbitCopies (4.0s)
+✔ [9127/9133] Built SL_SampledIndexLinkage (4.9s)
+⚠ [9128/9137] Built SL_SeparatorTransport (3.7s)
+warning: SL_SeparatorTransport.lean:66:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [9129/9141] Built SL_InvariantCuts (5.2s)
+✔ [9130/9141] Built SL_PairedBalance (4.1s)
+✔ [9131/9141] Built SL_AnchoredSampleLinkage (5.5s)
+✔ [9132/9148] Built SL_SheetProjection (4.7s)
+✔ [9133/9148] Built SL_CoreCount (4.6s)
+⚠ [9134/9148] Built SL_CoreRectangleParameters (4.6s)
+warning: SL_CoreRectangleParameters.lean:60:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: SL_CoreRectangleParameters.lean:60:2: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_CoreRectangleParameters.lean:60:6: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [9135/9148] Built SL_CoverStructure (3.7s)
+✔ [9136/9150] Built SL_PhysicalBlockScale (4.2s)
+✔ [9137/9150] Built SL_CoverHost (4.6s)
+✔ [9138/9150] Built SL_TerminalDartMerge (4.3s)
+✔ [9139/9152] Built SL_StrongCover (4.3s)
+⚠ [9140/9155] Built SL_CHSBlocks (4.3s)
+warning: SL_CHSBlocks.lean:16:8: automatically included section variable(s) unused in theorem `_private.SL_CHSBlocks.0.DenseVTSpanning.retained_mean_bound`:
+  [Fintype X]
+  [Nonempty X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype X] [Nonempty X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SL_CHSBlocks.lean:73:6: Unused tactic linter: `change y ∈ B.filter (K.Adj u) ↔ y ∈ Finset.univ.filter (K.Adj u)` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_CHSBlocks.lean:106:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9141/9156] Built SL_TerminalEuler (4.6s)
+warning: SL_TerminalEuler.lean:18:8: automatically included section variable(s) unused in theorem `_private.SL_TerminalEuler.0.DenseVTSpanning.count_used_darts`:
+  [Fintype E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SL_TerminalEuler.lean:33:14: This simp argument is unused:
+  List.count_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [terminalBlockIndicator, Nat.add_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SL_TerminalEuler.lean:33:53: This simp argument is unused:
+  Nat.add_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [List.count_cons, terminalBlockIndicator]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SL_TerminalEuler.lean:34:14: This simp argument is unused:
+  List.count_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [terminalBlockIndicator, heq, Ne.symm heq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SL_TerminalEuler.lean:34:57: This simp argument is unused:
+  Ne.symm heq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [List.count_cons, terminalBlockIndicator, heq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SL_TerminalEuler.lean:106:30: This simp argument is unused:
+  List.count_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [List.count_append, he, Ne.symm he] at cnt
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SL_TerminalEuler.lean:106:46: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [List.count_append, List.count_cons, Ne.symm he] at cnt
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9142/9156] Built SL_StrongPartition (4.0s)
+warning: SL_StrongPartition.lean:29:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9143/9159] Built SL_OrbitAvoid (7.6s)
+warning: SL_OrbitAvoid.lean:64:17: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SL_OrbitAvoid.lean:104:21: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [9144/9159] Built SL_Incidence (4.5s)
+warning: SL_Incidence.lean:78:24: This simp argument is unused:
+  nsmul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [9145/9159] Built SL_PhysicalSheetCuts (6.5s)
+✔ [9146/9159] Built SL_PhysicalConnector (4.0s)
+⚠ [9147/9159] Built SL_QuotientColumns (3.9s)
+warning: SL_QuotientColumns.lean:18:0: automatically included section variable(s) unused in theorem `DenseVTSpanning.quotient_column_norm`:
+  [Fintype E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SL_QuotientColumns.lean:26:0: automatically included section variable(s) unused in theorem `DenseVTSpanning.quotient_gauged_column_sum`:
+  [Fintype E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [9148/9159] Built SL_BoundaryProjection (3.8s)
+⚠ [9149/9162] Built SL_CoarseConnectorTree (3.8s)
+warning: SL_CoarseConnectorTree.lean:33:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [9150/9163] Built SL_PairedConnectorSupport (3.9s)
+✔ [9151/9163] Built SL_HostCoreRectangles (4.2s)
+⚠ [9152/9163] Built SL_QuotientTree (4.8s)
+warning: SL_QuotientTree.lean:21:8: automatically included section variable(s) unused in theorem `_private.SL_QuotientTree.0.DenseVTSpanning.extendTransfers`:
+  [Fintype B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SL_QuotientTree.lean:47:80: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: SL_QuotientTree.lean:84:22: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: SL_QuotientTree.lean:47:76: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_QuotientTree.lean:47:80: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_QuotientTree.lean:84:18: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_QuotientTree.lean:84:22: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [9153/9163] Built SL_SignedConnectorKernel (5.7s)
+⚠ [9154/9163] Built SL_ConnectorGauge (8.2s)
+warning: SL_ConnectorGauge.lean:27:56: Variable name `hp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SL_ConnectorGauge.lean:89:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [9155/9163] Built SL_BoundedSignedFlow (4.8s)
+warning: SL_BoundedSignedFlow.lean:41:19: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: SL_BoundedSignedFlow.lean:41:30: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: SL_BoundedSignedFlow.lean:22:0: automatically included section variable(s) unused in theorem `DenseVTSpanning.neutral_signed_flow`:
+  [DecidableEq E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SL_BoundedSignedFlow.lean:102:23: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+✔ [9156/9163] Built SL_CoreProtectedMatching (4.8s)
+✔ [9157/9171] Built SL_PhysicalConnectorTypes (3.9s)
+⚠ [9158/9171] Built SL_MatchedSheetConstruction (3.8s)
+warning: SL_MatchedSheetConstruction.lean:19:0: automatically included section variable(s) unused in theorem `DenseVTSpanning.matching_projections_cover`:
+  [DecidableEq W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [9159/9171] Built SL_PhysicalGaugedColumns (3.7s)
+✔ [9160/9172] Built SL_HostTerminalEuler (3.9s)
+✔ [9161/9174] Built SL_FractionalQuotas (2.1s)
+⚠ [9162/9174] Built SL_PairedAnchoredPhysicalLinkage (6.0s)
+warning: SL_PairedAnchoredPhysicalLinkage.lean:89:60: Variable name `r` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _r
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9163/9174] Built SL_ConnectorRoom (4.9s)
+warning: SL_ConnectorRoom.lean:26:63: Unused tactic linter: `push_cast` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [9164/9174] Built SL_BinaryMargins (2.7s)
+⚠ [9165/9179] Built SL_ResidualQuotas (4.2s)
+warning: SL_ResidualQuotas.lean:46:22: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: SL_ResidualQuotas.lean:48:22: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+✔ [9166/9180] Built SL_RoundTransport (2.4s)
+⚠ [9167/9180] Built SL_PairedVisitRouter (4.0s)
+warning: SL_PairedVisitRouter.lean:17:75: Variable name `r` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _r
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9168/9180] Built SL_RequestConnectorBudget (4.8s)
+warning: SL_RequestConnectorBudget.lean:26:12: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SL_RequestConnectorBudget.lean:26:12: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_RequestConnectorBudget.lean:33:29: Variable name `hp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9169/9180] Built SL_SignedAllocation (3.6s)
+warning: SL_SignedAllocation.lean:48:30: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SL_SignedAllocation.lean:50:30: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: SL_SignedAllocation.lean:49:25: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_SignedAllocation.lean:49:29: Unused tactic linter: `omega` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_SignedAllocation.lean:51:25: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_SignedAllocation.lean:49:29: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: SL_SignedAllocation.lean:51:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [9170/9181] Built SL_DisjointConnectors (12s)
+warning: SL_DisjointConnectors.lean:91:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✔ [9171/9181] Built SL_VirtualConnectorCut (5.3s)
+✔ [9172/9183] Built SL_ConnectorLoads (4.9s)
+⚠ [9173/9184] Built SL_RequestSigns (5.8s)
+warning: SL_RequestSigns.lean:67:35: This simp argument is unused:
+  ← Finset.mul_sum
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [e, Finset.sum_sub_distrib, mul_comm]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SL_RequestSigns.lean:54:21: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_RequestSigns.lean:57:23: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_RequestSigns.lean:59:23: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_RequestSigns.lean:54:21: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SL_RequestSigns.lean:57:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SL_RequestSigns.lean:59:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SL_RequestSigns.lean:121:11: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_RequestSigns.lean:121:15: Unused tactic linter: `omega` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_RequestSigns.lean:121:15: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+✔ [9174/9184] Built SL_RequestEndLists (3.6s)
+✔ [9175/9185] Built SL_RealizePhysicalTypes (4.5s)
+⚠ [9176/9185] Built SL_BlockDefects (4.8s)
+warning: SL_BlockDefects.lean:23:69: This simp argument is unused:
+  hs
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hb, Sign]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SL_BlockDefects.lean:31:11: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_BlockDefects.lean:31:15: Unused tactic linter: `omega` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_BlockDefects.lean:31:15: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: SL_BlockDefects.lean:43:47: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: SL_BlockDefects.lean:66:70: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hb, Sign]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9177/9188] Built SL_OrdinaryPlan (7.7s)
+warning: SL_OrdinaryPlan.lean:29:21: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: SL_OrdinaryPlan.lean:29:29: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: SL_OrdinaryPlan.lean:29:21: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: SL_OrdinaryPlan.lean:29:29: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: SL_OrdinaryPlan.lean:29:21: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: SL_OrdinaryPlan.lean:29:29: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: SL_OrdinaryPlan.lean:29:21: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: SL_OrdinaryPlan.lean:29:29: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: SL_OrdinaryPlan.lean:29:21: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: SL_OrdinaryPlan.lean:29:29: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: SL_OrdinaryPlan.lean:29:21: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: SL_OrdinaryPlan.lean:29:29: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: SL_OrdinaryPlan.lean:29:21: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: SL_OrdinaryPlan.lean:29:29: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: SL_OrdinaryPlan.lean:29:21: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: SL_OrdinaryPlan.lean:29:29: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+⚠ [9178/9188] Built SL_GaugedRequest (5.1s)
+warning: SL_GaugedRequest.lean:43:33: This simp argument is unused:
+  ← Finset.mul_sum
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.sum_sub_distrib, mul_comm]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9179/9188] Built SL_OrdinaryPlanLoads (5.6s)
+warning: SL_OrdinaryPlanLoads.lean:57:31: This simp argument is unused:
+  nsmul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9180/9188] Built SL_ComponentTerminals (5.4s)
+warning: SL_ComponentTerminals.lean:78:68: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SL_ComponentTerminals.lean:78:68: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [9181/9188] Built SL_OrdinaryRequestConnectors (4.3s)
+⚠ [9182/9188] Built SL_FreeOrderTransport (2.5s)
+warning: SL_FreeOrderTransport.lean:46:6: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_FreeOrderTransport.lean:46:6: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [9183/9191] Built SL_OrdinaryFreeOrders (2.0s)
+⚠ [9184/9193] Built SL_PairedRequestFlow (4.6s)
+warning: SL_PairedRequestFlow.lean:76:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [9185/9194] Built SL_Budgets (3.2s)
+warning: SL_Budgets.lean:44:59: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_Budgets.lean:44:63: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_Budgets.lean:54:61: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_Budgets.lean:44:63: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: SL_Budgets.lean:54:61: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SL_Budgets.lean:67:51: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_Budgets.lean:67:55: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_Budgets.lean:76:42: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_Budgets.lean:76:46: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_Budgets.lean:80:53: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_Budgets.lean:80:57: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_Budgets.lean:67:55: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: SL_Budgets.lean:76:46: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: SL_Budgets.lean:80:57: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: SL_Budgets.lean:139:36: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_Budgets.lean:139:40: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_Budgets.lean:139:40: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [9186/9194] Built SL_OrdinaryRequestQuotas (5.4s)
+warning: SL_OrdinaryRequestQuotas.lean:89:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [9187/9194] Built SL_PairedRequestConnectors (3.9s)
+⚠ [9188/9196] Built SL_PairedPlanLoads (4.9s)
+warning: SL_PairedPlanLoads.lean:20:87: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SL_PairedPlanLoads.lean:20:87: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_PairedPlanLoads.lean:48:31: This simp argument is unused:
+  nsmul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [9189/9196] Built SL_AllocationScales (2.0s)
+⚠ [9190/9199] Built SL_PairedQuotaColumns (4.7s)
+warning: SL_PairedQuotaColumns.lean:45:69: This simp argument is unused:
+  hs
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hb, Sign]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SL_PairedQuotaColumns.lean:68:35: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+✔ [9191/9199] Built SL_PairedOrderMargins (3.1s)
+⚠ [9192/9199] Built SL_ConnectorVisitOrder (8.4s)
+warning: SL_ConnectorVisitOrder.lean:54:10: This simp argument is unused:
+  nsmul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SL_ConnectorVisitOrder.lean:76:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SL_ConnectorVisitOrder.lean:82:42: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [9193/9199] Built SL_PhysicalSheetScale (3.8s)
+✔ [9194/9204] Built SL_PairedQuotaBudget (5.7s)
+✔ [9195/9204] Built SL_PairedFreeOrders (4.2s)
+✔ [9196/9208] Built SL_PairedRequestCharges (4.2s)
+✔ [9197/9208] Built SL_LayerAssembly (4.0s)
+⚠ [9198/9208] Built SL_PairedRequestQuotas (4.5s)
+warning: SL_PairedRequestQuotas.lean:63:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [9199/9214] Built SL_CircuitAssembly (3.7s)
+⚠ [9200/9214] Built SL_RequestVisitOrders (5.5s)
+warning: SL_RequestVisitOrders.lean:99:41: This simp argument is unused:
+  nsmul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ind, ordinaryConnectorIncidence]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SL_RequestVisitOrders.lean:118:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [9201/9214] Built SL_DartPieceAssembly (4.4s)
+✔ [9202/9214] Built SL_ProtectedPoolCount (3.6s)
+✔ [9203/9214] Built SL_VisitPartition (4.6s)
+✔ [9204/9214] Built SL_SplitMatchingOrders (4.9s)
+✔ [9205/9215] Built SL_VisitBlockFibers (4.1s)
+⚠ [9206/9215] Built SL_ResidualSingletons (4.8s)
+warning: SL_ResidualSingletons.lean:18:0: automatically included section variable(s) unused in theorem `DenseVTSpanning.matchedHit_card`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [9207/9215] Built SL_VisitEndpointInjectivity (21s)
+⚠ [9208/9215] Built SL_JointLayerTails (4.2s)
+warning: SL_JointLayerTails.lean:13:8: automatically included section variable(s) unused in theorem `_private.SL_JointLayerTails.0.DenseVTSpanning.PermutationSampling.degrees_on_image`:
+  [Fintype V]
+  [Nonempty V]
+  [Fintype A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [Nonempty V] [Fintype A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SL_JointLayerTails.lean:38:8: automatically included section variable(s) unused in theorem `_private.SL_JointLayerTails.0.DenseVTSpanning.PermutationSampling.three_failures_le`:
+  [Nonempty V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [9209/9215] Built SL_ResidualTerminalPairs (4.3s)
+✔ [9210/9216] Built SL_RequestBlockAssembly (4.3s)
+⚠ [9211/9216] Built SL_PairedVisitImbalance (4.1s)
+warning: SL_PairedVisitImbalance.lean:79:17: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SL_PairedVisitImbalance.lean:79:34: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SL_PairedVisitImbalance.lean:79:49: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SL_PairedVisitImbalance.lean:54:76: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SL_PairedVisitImbalance.lean:79:65: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SL_PairedVisitImbalance.lean:54:76: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_PairedVisitImbalance.lean:66:12: Unused tactic linter: `rfl` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_PairedVisitImbalance.lean:79:65: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9212/9216] Built SL_ResidualSheetAssembly (3.8s)
+warning: SL_ResidualSheetAssembly.lean:36:8: automatically included section variable(s) unused in theorem `_private.SL_ResidualSheetAssembly.0.DenseVTSpanning.partition_proj`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SL_ResidualSheetAssembly.lean:56:8: automatically included section variable(s) unused in theorem `_private.SL_ResidualSheetAssembly.0.DenseVTSpanning.slot_partition`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [9213/9216] Built SL_DependenceBudget (4.5s)
+⚠ [9214/9223] Built SL_Lopsided (4.9s)
+warning: SL_Lopsided.lean:139:17: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SL_Lopsided.lean:139:28: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SL_Lopsided.lean:140:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: SL_Lopsided.lean:131:12: This simp argument is unused:
+  Finset.forall_mem_insert
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hS, hb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9215/9230] Built SL_PairedVisitAssembly (9.4s)
+warning: SL_PairedVisitAssembly.lean:100:47: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: SL_PairedVisitAssembly.lean:102:28: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+⚠ [9216/9230] Built SL_PermutationLLL (4.5s)
+warning: SL_PermutationLLL.lean:53:73: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SL_PermutationLLL.lean:53:80: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: SL_PermutationLLL.lean:53:73: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SL_PermutationLLL.lean:53:80: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: SL_PermutationLLL.lean:53:73: This simp argument is unused:
+  if_pos
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [w, M, clear, if_neg, hc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SL_PermutationLLL.lean:53:80: This simp argument is unused:
+  if_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [w, M, clear, if_pos, hc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [9217/9230] Built SL_PairedBlockData (4.4s)
+⚠ [9218/9233] Built SL_NarrowSheetWindow (4.4s)
+warning: SL_NarrowSheetWindow.lean:27:84: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: SL_NarrowSheetWindow.lean:27:80: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_NarrowSheetWindow.lean:27:84: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [9219/9233] Built SL_PermutationLoads (3.8s)
+✔ [9220/9233] Built SL_PairedTerminalGroups (4.5s)
+⚠ [9221/9235] Built SL_ResidualReservationBudget (4.3s)
+warning: SL_ResidualReservationBudget.lean:24:19: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [9222/9238] Built SL_PairedVisitReservations (5.5s)
+warning: SL_PairedVisitReservations.lean:61:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9223/9238] Built SL_Simultaneous (6.5s)
+warning: SL_Simultaneous.lean:29:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: SL_Simultaneous.lean:22:8: automatically included section variable(s) unused in theorem `_private.SL_Simultaneous.0.DenseVTSpanning.PermutationSampling.sum_unique_block`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SL_Simultaneous.lean:55:28: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: SL_Simultaneous.lean:55:24: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_Simultaneous.lean:55:28: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_Simultaneous.lean:116:33: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+✔ [9224/9238] Built SL_RouterSheetWindow (4.8s)
+✔ [9225/9242] Built SL_PhysicalLossBudget (5.5s)
+✔ [9226/9242] Built SL_AnchoredLinkageBudget (4.4s)
+⚠ [9227/9244] Built SL_SamplingBudget (5.9s)
+warning: SL_SamplingBudget.lean:32:29: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: SL_SamplingBudget.lean:109:37: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: SL_SamplingBudget.lean:109:33: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_SamplingBudget.lean:109:37: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [9228/9244] Built SL_VisitSubpoolRoom (4.7s)
+✔ [9229/9244] Built SL_PairedVisitAnchorBudget (4.5s)
+✔ [9230/9245] Built SL_SimultaneousLayers (3.9s)
+✔ [9231/9245] Built SL_JointLayerBudget (4.4s)
+✔ [9232/9245] Built SL_AuxiliaryClosingEdges (5.4s)
+✔ [9233/9245] Built SL_PairedHostVisitBounds (8.6s)
+⚠ [9234/9246] Built SL_SixthLayerScale (4.8s)
+warning: SL_SixthLayerScale.lean:37:72: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SL_SixthLayerScale.lean:37:72: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_SixthLayerScale.lean:91:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SL_SixthLayerScale.lean:91:57: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [9235/9246] Built SL_PhysicalGoodLayers (4.5s)
+✔ [9236/9248] Built SL_CyclesToPaths (3.9s)
+⚠ [9237/9248] Built SL_SixthLayerThreshold (5.2s)
+warning: SL_SixthLayerThreshold.lean:19:64: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: SL_SixthLayerThreshold.lean:19:60: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_SixthLayerThreshold.lean:19:64: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_SixthLayerThreshold.lean:66:28: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: SL_SixthLayerThreshold.lean:66:24: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_SixthLayerThreshold.lean:66:28: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [9238/9251] Built SL_VisitLoadBudget (5.2s)
+✔ [9239/9251] Built SL_HostLayerMargins (4.3s)
+✔ [9240/9251] Built SL_GlobalLayerSampling (3.0s)
+⚠ [9241/9252] Built SL_OrdinaryAnchoredLinkage (4.1s)
+warning: SL_OrdinaryAnchoredLinkage.lean:85:55: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SL_OrdinaryAnchoredLinkage.lean:85:55: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [9242/9252] Built SL_OrdinaryVisitLoss (5.5s)
+✔ [9243/9253] Built SL_NarrowLayerSampling (4.6s)
+✔ [9244/9253] Built SL_RouterSheetSampling (6.7s)
+✔ [9245/9253] Built SL_SubBudget (3.9s)
+⚠ [9246/9253] Built SL_OrdinaryVisitSampleAssembly (12s)
+warning: SL_OrdinaryVisitSampleAssembly.lean:112:47: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SL_OrdinaryVisitSampleAssembly.lean:112:47: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9247/9253] Built SL_OrdinaryVisitSamples (6.2s)
+warning: SL_OrdinaryVisitSamples.lean:63:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9248/9260] Built SL_PairedVisitSamples (5.8s)
+warning: SL_PairedVisitSamples.lean:82:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SL_PairedVisitSamples.lean:84:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [9249/9260] Built SL_Select (5.6s)
+⚠ [9250/9260] Built SL_SplitRouterLayers (4.4s)
+warning: SL_SplitRouterLayers.lean:49:8: Unused tactic linter: `change _ ≤ (k : ℝ)` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_SplitRouterLayers.lean:115:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [9251/9262] Built SL_SubRequest (3.0s)
+⚠ [9252/9262] Built SL_OrdinaryHostRouting (7.6s)
+warning: SL_OrdinaryHostRouting.lean:71:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SL_OrdinaryHostRouting.lean:58:49: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SL_OrdinaryHostRouting.lean:108:15: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SL_OrdinaryHostRouting.lean:58:49: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_OrdinaryHostRouting.lean:108:15: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [9253/9265] Built SL_PairedVisitMatching (5.5s)
+⚠ [9254/9265] Built SL_Splice (5.1s)
+warning: SL_Splice.lean:79:53: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SL_Splice.lean:84:21: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: SL_Splice.lean:84:33: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SL_Splice.lean:87:21: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: SL_Splice.lean:87:43: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✔ [9255/9266] Built SL_Subdivision (3.6s)
+⚠ [9256/9266] Built SL_AnchorData (3.6s)
+warning: SL_AnchorData.lean:25:28: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SL_AnchorData.lean:34:32: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [9257/9266] Built SL_AnchorAssembly (4.3s)
+warning: SL_AnchorAssembly.lean:37:22: This simp argument is unused:
+  hm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [oldAnchorPos, hu, eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SL_AnchorAssembly.lean:37:30: This simp argument is unused:
+  eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [oldAnchorPos, hm, hu]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SL_AnchorAssembly.lean:49:22: This simp argument is unused:
+  hm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [oldAnchorPos, hv, eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [9258/9267] Built SL_AnchorNeighbours (4.6s)
+⚠ [9259/9267] Built SL_AnchorCount (3.8s)
+warning: SL_AnchorCount.lean:31:21: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+⚠ [9260/9267] Built SL_AnchorRequest (4.4s)
+warning: SL_AnchorRequest.lean:20:27: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SL_AnchorRequest.lean:20:27: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9261/9272] Built SL_AnchorGaps (3.6s)
+warning: SL_AnchorGaps.lean:37:20: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SL_AnchorGaps.lean:43:20: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SL_AnchorGaps.lean:45:17: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SL_AnchorGaps.lean:47:17: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [9262/9273] Built SL_QuantitativeReduction (4.1s)
+warning: SL_QuantitativeReduction.lean:46:55: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: SL_QuantitativeReduction.lean:46:51: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_QuantitativeReduction.lean:46:55: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9264/9276] Built SL_OddWalk (2.6s)
+warning: SL_OddWalk.lean:31:66: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_OddWalk.lean:32:18: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_OddWalk.lean:33:18: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_OddWalk.lean:34:18: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_OddWalk.lean:38:66: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_OddWalk.lean:39:18: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_OddWalk.lean:40:18: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_OddWalk.lean:41:18: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_OddWalk.lean:31:66: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SL_OddWalk.lean:32:18: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SL_OddWalk.lean:33:18: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SL_OddWalk.lean:34:18: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SL_OddWalk.lean:38:66: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SL_OddWalk.lean:39:18: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SL_OddWalk.lean:40:18: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SL_OddWalk.lean:41:18: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [9265/9276] Built SL_Blowup (5.4s)
+warning: SL_Blowup.lean:26:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SL_Blowup.lean:188:4: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [atV, i0, i1] at hh
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: SL_Blowup.lean:79:14: This simp argument is unused:
+  ZMod.natCast_zmod_val
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [t]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SL_Blowup.lean:178:44: This simp argument is unused:
+  ZMod.natCast_self
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [seq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SL_Blowup.lean:156:30: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: SL_Blowup.lean:46:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SL_Blowup.lean:47:21: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SL_Blowup.lean:46:22: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_Blowup.lean:47:21: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_Blowup.lean:156:26: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_Blowup.lean:156:30: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [9266/9276] Built SL_AnchorScale (3.9s)
+✔ [9267/9276] Built SL_StrongPairedReduction (4.3s)
+✔ [9268/9276] Built SL_Lower (5.1s)
+✔ [9269/9276] Built SL_AnchorObstruction (3.8s)
+✔ [9270/9276] Built SL_ReviewFaultObstruction (4.8s)
+⚠ [9271/9276] Built SL_PairedHostRouting (8.9s)
+warning: SL_PairedHostRouting.lean:44:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SL_PairedHostRouting.lean:136:13: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SL_PairedHostRouting.lean:136:13: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [9272/9276] Built SL_AnchorUniform (4.0s)
+⚠ [9273/9276] Built SL_ManuscriptHamilton (4.6s)
+warning: SL_ManuscriptHamilton.lean:153:32: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: SL_ManuscriptHamilton.lean:153:28: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SL_ManuscriptHamilton.lean:153:32: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9274/9276] Built SL_ReviewCorollaries (3.2s)
+warning: SL_ReviewCorollaries.lean:37:34: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SL_ReviewCorollaries.lean:41:34: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: SL_ReviewCorollaries.lean:81:4: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [requestEndList, R] at inside
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+✔ [9275/9276] Built SL_ReviewSolution (2.2s)
+Build completed successfully (9276 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, DenseVTSpanning.e12d_proof, DenseVTSpanning.e17_proof, DenseVTSpanning.e18Upper_proof, DenseVTSpanning.e18Lower_proof, DenseVTSpanning.x06_anchored, DenseVTSpanning.anchorPhysical_exact_gaps, DenseVTSpanning.x06_short_odd_gaps_impossible, DenseVTSpanning.one_spanning_cycle_of_routes, DenseVTSpanning.slA13_hamiltonian_five_sixths, DenseVTSpanning.review_global_fault_budget, DenseVTSpanning.review_uniform, DenseVTSpanning.review_hamiltonian_all_orders, DenseVTSpanning.review_isolated_survivor_obstruction, DenseVTSpanning.review_neighborhood_cycle_obstruction, DenseVTSpanning.review_linear_fault_obstruction, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from SL_ReviewSolution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!

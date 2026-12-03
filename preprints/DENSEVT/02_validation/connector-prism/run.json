@@ -1,0 +1,21 @@
+{
+  "artifact_digest": "sha256:063709a90a5a7d1d0df529aebe77a62aa29d1b3234fc751bf6d340503407a105",
+  "artifact_id": 15699397609,
+  "artifact_name": "connector-example",
+  "attempt": 1,
+  "conclusion": "success",
+  "git_blob_ids": {
+    "ConnectorPrism.lean": "4fa6b57dec6047f3f4175edff6e2485c78ed7fe4",
+    "sl-a13-x06-prism.yml": "3e44851a412222b994db2f1952d841b4b58fa52b"
+  },
+  "head_sha": "4a927da3010faa113b222995e959c16cdf77ea98",
+  "html_url": "https://github.com/jtraverso/combinatorics-graph-theory-papers/actions/runs/47065314556",
+  "id": 47065314556,
+  "sha256": {
+    "ConnectorPrism.lean": "6e25c142a3b8b993ab91aee3ae76a54fc9069a2b969df2a77326890423bc61fb",
+    "prism.txt": "7d93c3af1c0e458a41cb4440c0f639dd671398238a20aa5e49f709d0f7c2ab14",
+    "sl-a13-x06-prism.yml": "5673a95b3cc177cdb481fd33dd396126cbf8d234d197fd940a508e86e8cdef58"
+  },
+  "status": "completed",
+  "updated_at": "2026-12-03T08:23:57Z"
+}

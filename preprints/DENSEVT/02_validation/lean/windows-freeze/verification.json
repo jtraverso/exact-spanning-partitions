@@ -1,0 +1,24 @@
+{
+  "proof_archive_sha256": "6f309605ec19efab93e35f3ee719eabf32df12647f5e09934c981204ccd4823e",
+  "source_revision": "16979196fd608b61940c073114761caed8b77001",
+  "lean": "4.35.0 (x86_64-w64-windows-gnu)",
+  "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "machine": "Windows workstation",
+  "project_module_cache_run": "https://github.com/jtraverso/dense-vertex-transitive-spanning-partitions/actions/runs/47121140158",
+  "project_module_cache_sha256": "08496568dbc360d401e858117dda7fc944bfc919f97ef3e586b96b513e36a4a2",
+  "recompiled_modules": [
+    "SL_AnchorGaps",
+    "SL_AnchorObstruction",
+    "SL_AnchorUniform",
+    "SL_Lower",
+    "SL_ManuscriptHamilton",
+    "SL_PairedHostRouting",
+    "SL_ReviewCorollaries",
+    "SL_ReviewFaultObstruction"
+  ],
+  "declarations_audited": {
+    "main": 15,
+    "connector_prism": 2,
+    "edge_fault": 3
+  }
+}

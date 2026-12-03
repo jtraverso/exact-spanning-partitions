@@ -1,0 +1,136 @@
+% Adapted from the author's public Erdos Paper IV v1.23 series_template.tex.
+% Layout provenance is recorded in 02_validation; the Markdown is semantic authority.
+\documentclass[english,11pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{fontspec}
+\setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,ItalicFont=lmroman10-italic.otf,BoldItalicFont=lmroman10-bolditalic.otf]
+\setsansfont{lmsans10-regular.otf}[BoldFont=lmsans10-bold.otf]
+\setmonofont{lmmono10-regular.otf}[Scale=MatchLowercase]
+\usepackage{amsmath,amssymb}
+\providecommand{\mathscr}{\mathcal}
+\usepackage[english]{babel}
+\usepackage{microtype,parskip}
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{xcolor,xurl}
+\usepackage{hyperref,bookmark}
+\usepackage{etoolbox,needspace}
+\setcounter{secnumdepth}{-\maxdimen}
+\setlength{\emergencystretch}{3em}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\newcounter{none}
+\AtBeginEnvironment{longtable}{\Needspace{8\baselineskip}\small}
+\pretocmd{\section}{\Needspace{5\baselineskip}}{}{}
+\pretocmd{\subsection}{\Needspace{7\baselineskip}}{}{}
+\pretocmd{\subsubsection}{\Needspace{6\baselineskip}}{}{}
+\urlstyle{same}
+
+\usepackage{graphicx}
+\providecommand{\pandocbounded}[1]{#1}
+
+\usepackage{float}
+
+\usepackage{unicode-math}
+\setmathfont{latinmodern-math.otf}
+\setmonofont{DejaVuSansMono.ttf}
+\setlength{\headheight}{14pt}
+\newcommand{\real}{\mathbb R}
+\providecommand{\passthrough}[1]{#1}
+\providecommand{\pandocbounded}[1]{#1}
+\providecommand{\dospacing}{}
+\hypersetup{pdfauthor={Juan Pablo Traverso Gianini},pdftitle={Formal companion to Exact spanning path and cycle partitions in dense vertex-transitive graphs},pdflang={en-US},colorlinks=true,linkcolor=blue,urlcolor=blue,citecolor=blue}
+\title{Formal companion to Exact spanning path and cycle partitions in dense vertex-transitive graphs}
+\author{Juan Pablo Traverso Gianini\\\small Independent researcher, Santiago, Chile\\\small \href{mailto:jtraverso@gmail.com}{\nolinkurl{jtraverso@gmail.com}} · ORCID \href{https://orcid.org/0009-0003-6068-4096}{0009-0003-6068-4096}}
+\date{}\begin{document}\raggedbottom\maketitle
+\begin{center}\textbf{Preprint 1.0 · December 3, 2026}\\
+DOI \url{https://doi.org/10.5281/zenodo.24787861}\\
+\url{https://github.com/jtraverso/exact-spanning-partitions}\end{center}
+\subsection{Abstract}\label{abstract}
+
+The manuscript and this companion share a quantitative statement about a finite connected vertex-transitive host. Its witnesses list the vertices in each requested component, check each edge against the surviving graph and account for the entire surviving vertex set. A cycle witness includes the closing edge. Distances between marks count edges.
+
+\href{https://github.com/jtraverso/exact-spanning-partitions/blob/main/preprints/DENSEVT/05_formalization/SL-A13-X06-Lean-v1.3.zip}{Download the complete Lean project} · \href{https://github.com/jtraverso/exact-spanning-partitions/blob/main/preprints/DENSEVT/01_manuscript/dense-vt-spanning-partitions-en.pdf}{Read the manuscript} · \href{https://github.com/jtraverso/exact-spanning-partitions/blob/main/publication/AUDIT.md}{Internal audit}
+
+\subsection{Correspondence with the paper}\label{correspondence-with-the-paper}
+
+All declarations below are in the namespace \texttt{DenseVTSpanning}. The axiom audit lists the fifteen names individually. The independent challenge file states the same claims against its own specification. The solution module and the challenge module have disjoint project import closures.
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{e12d\_proof} --- Theorem 2.1. The preselected partition supports every compatible ordinary request.
+\item
+  \texttt{e17\_proof} --- Theorem 2.2. The prescribed branch vertices and edge lengths give a spanning subdivision.
+\item
+  \texttt{e18Upper\_proof} --- Theorems 2.1 and 2.2. The two conclusions share a partition, with the sixth-power order and cubic fault bounds.
+\item
+  \texttt{e18Lower\_proof} --- Proposition 2.3. Arbitrarily large odd-cycle blowups rule out smaller universal orders.
+\item
+  \texttt{x06\_anchored} --- Corollary 2.4. All prescribed marked cycles and remaining components coexist.
+\item
+  \texttt{anchorPhysical\_exact\_gaps} --- Corollary 2.4. Consecutive marks are at the requested cyclic edge distances, including a full circuit for one mark.
+\item
+  \texttt{x06\_short\_odd\_gaps\_impossible} --- §9.2. An odd gap shorter than the odd base cycle is impossible between two marks in one fiber.
+\item
+  \texttt{one\_spanning\_cycle\_of\_routes} --- §9.3. A single spanning cycle request yields an actual Hamilton cycle.
+\item
+  \texttt{slA13\_hamiltonian\_five\_sixths} --- Corollary 2.5. The degree bound implies mathlib\textquotesingle s \texttt{SimpleGraph.IsHamiltonian} above an absolute host order.
+\item
+  \texttt{review\_global\_fault\_budget} --- Corollary 2.6. Counting each failed edge once controls the partition-dependent budget, including any charge for roots.
+\item
+  \texttt{review\_uniform} --- Theorems 2.1 and 2.2, Corollaries 2.4, 2.7 and 2.8. Routes, subdivisions, marks, a prescribed spanning path and prescribed cycle factors have a common partition and constants. For Corollaries 2.7 and 2.8 this declaration gives sufficiency. Necessity follows by counting the vertices in each part along the alternating components.
+\item
+  \texttt{review\_hamiltonian\_all\_orders} --- Corollary 2.5. An absolute degree coefficient absorbs the finite host-order cutoff.
+\item
+  \texttt{review\_isolated\_survivor\_obstruction} --- Observation 8.1 (vertex faults). A surviving isolated vertex prevents a physical spanning cycle.
+\item
+  \texttt{review\_neighborhood\_cycle\_obstruction} --- Observation 8.1 (vertex faults). Deleting a full neighborhood gives a compatible one-cycle request with no realization under the stated nonbipartite and size assumptions.
+\item
+  \texttt{review\_linear\_fault\_obstruction} --- Observation 8.1 (vertex faults). For every density in the stated range and both requested thresholds, one obtains a blowup with the asserted degree and failed neighborhood.
+\end{itemize}
+
+In the quantitative interface \texttt{E18Upper}, the constants bound both integer thresholds from above after multiplication by the sixth power of the density. Raising both thresholds to the common rounded upper bound gives the presentation in §2. The appendix reproduces the original interface verbatim. The stronger \texttt{ReviewUniform} supplies a common witness also for the marked and one-component requests. The table of concrete parameter losses in §4.3 explains the written proof.
+
+\subsection{Author\textquotesingle s earlier work}\label{authors-earlier-work}
+
+The directed ladder switch is an identifiable point of mathematical reuse. The earlier collection gives a switch on one ladder. Here disjoint switched intervals are joined on a spanning cycle and used to absorb residual paths. Compare \texttt{Ladder.absorb\_into\_rung\_cycle} with \texttt{ladder\_switch\_spanning\_cycle} and \texttt{simultaneous\_ladder\_switch} in the present \texttt{SL\_LadderSwitch.lean}. Fixed-fraction sampling in the same earlier collection supplies a precedent for robust sampling. The present exact-size estimates and associated degree bounds are proved in the distributed sources. \href{https://palomar-registry.org/entry?id=PALOMAR-2026-11-22-000032&version=1}{Versioned Palomar entry} · \href{https://github.com/jtraverso/overfull-criteria/blob/ce7f10c99acd753956f214fa93f1b9f48ecba654/OverfullWork/DirectedLadderAbsorption.lean\#L58}{Earlier switch}
+
+The author gave a formal Lean proof of the Hamilton-cycle existence part of the fixed-density theorem of Christofides, Hladký and Máthé {[}24{]}. Its source imports the author\textquotesingle s robust-expander collection. The present proof has its own local modules and mathlib dependency. The new density-uniform argument and the specialization to a single cycle appear in the present package. \href{https://github.com/jtraverso/dense-vertex-transitive-hamiltonicity/tree/ec4ba5d3c380d73889c17dfc35a397427718756b}{Earlier formalization} · \href{https://github.com/jtraverso/exact-spanning-partitions/blob/main/preprints/DENSEVT/02_validation/references-and-priority.md}{Bibliographic and provenance checks}
+
+\subsection{Reproduction}\label{reproduction}
+
+The complete archive contains the stable Lean 4.35.0 toolchain pin, the dependency lock file and its mathlib revision, all the local proof modules, the pinned statements, the checker, and instructions for the kernel and Comparator runs. Compare the archive digest with the release manifest before extraction. \href{https://github.com/jtraverso/exact-spanning-partitions/blob/main/preprints/DENSEVT/04_integrity/SHA256SUMS}{SHA-256 manifest}
+
+\subsection{Verification record}\label{verification-record}
+
+The illustrative matching cut in Corollary 2.6 has an additional, standalone Mathlib proof of the properties of the clique prism. \href{https://github.com/jtraverso/exact-spanning-partitions/blob/main/preprints/DENSEVT/02_validation/connector-prism/README.md}{Example and verification}
+
+The archived kernel and Comparator runs cover source revision \texttt{16979196fd60}. Lean reported the axioms of all fifteen main declarations. Comparator matched the independent statements against the solution, and Nanoda checked the exported proofs. The source archive includes the statements, proof modules, and transcripts. The official repository also records a fresh Lean run on the pinned sources. \href{https://github.com/jtraverso/exact-spanning-partitions/tree/main/preprints/DENSEVT/02_validation/lean}{Verification evidence}
+
+\subsubsection{Edge deletions in Observation 8.1}\label{edge-deletions-in-observation-8.1}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Declaration in \texttt{DenseVTSpanning}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Conclusion
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\texttt{failedStar\_card} & The star deleted at a vertex has as many distinct undirected edges as the vertex has neighbors. \\
+\texttt{failedStar\_blocks\_routes} & A surviving vertex with every incident edge deleted prevents a physical spanning partition into components of order at least two. \\
+\texttt{review\_linear\_edge\_fault\_obstruction} & The odd-cycle blowups admit a compatible one-cycle request of arbitrarily large order and an obstructing edge star of size \(2s\) on \(qs\) vertices, with no vertex deletions. \\
+\end{longtable}
+}
+
+These three declarations have a separate stable-kernel and axiom check. The written proof computes the charge of the star for every admissible partition. The fifteen main declarations above are the scope of the independent statement comparison. \href{https://github.com/jtraverso/exact-spanning-partitions/blob/main/preprints/DENSEVT/02_validation/edge-fault/README.md}{Verified supplementary run and reproducible sources}
+
+The proof of §7.3 uses \texttt{disjoint\_surviving\_connectors} to choose connectors. The declaration \texttt{connector\_incidences\_of\_type\_load} bounds their load in each cell. \href{https://github.com/jtraverso/exact-spanning-partitions/blob/main/preprints/DENSEVT/02_validation/routing-review.md}{Proof review and source locations}
+
+The manuscript presents admissibility on the physical block. Section 3.2 proves the equivalence with \texttt{SameLift} reachability in the pinned \texttt{Admissible} predicate. The auxiliary check for the failed star verifies its cardinality and the exclusion of a spanning partition when a surviving vertex is isolated. The equality of the partition-dependent charge with the degree of the center is the incidence count in Observation 8.1. Mader's theorem is cited as external context. \href{https://github.com/jtraverso/exact-spanning-partitions/blob/main/preprints/DENSEVT/02_validation/technical-proof-audit.md}{Definition comparison} · \href{https://github.com/jtraverso/exact-spanning-partitions/blob/main/preprints/DENSEVT/02_validation/result-numbering.md}{Historical numbering}
+\end{document}

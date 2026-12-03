@@ -1,0 +1,17 @@
+{
+  "anchorPhysical_exact_gaps": "SL_AnchorGaps",
+  "e12d_proof": "SL_PairedHostRouting",
+  "e17_proof": "SL_PairedHostRouting",
+  "e18Lower_proof": "SL_Lower",
+  "e18Upper_proof": "SL_PairedHostRouting",
+  "one_spanning_cycle_of_routes": "SL_ManuscriptHamilton",
+  "review_global_fault_budget": "SL_ReviewCorollaries",
+  "review_hamiltonian_all_orders": "SL_ReviewCorollaries",
+  "review_isolated_survivor_obstruction": "SL_ReviewFaultObstruction",
+  "review_linear_fault_obstruction": "SL_ReviewFaultObstruction",
+  "review_neighborhood_cycle_obstruction": "SL_ReviewFaultObstruction",
+  "review_uniform": "SL_ReviewCorollaries",
+  "slA13_hamiltonian_five_sixths": "SL_ManuscriptHamilton",
+  "x06_anchored": "SL_AnchorUniform",
+  "x06_short_odd_gaps_impossible": "SL_AnchorObstruction"
+}

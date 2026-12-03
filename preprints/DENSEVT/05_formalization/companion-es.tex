@@ -1,0 +1,108 @@
+% Adapted from the author's public Erdos Paper IV v1.23 series_template.tex.
+% Layout provenance is recorded in 02_validation; the Markdown is semantic authority.
+\documentclass[spanish,11pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{fontspec}
+\setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,ItalicFont=lmroman10-italic.otf,BoldItalicFont=lmroman10-bolditalic.otf]
+\setsansfont{lmsans10-regular.otf}[BoldFont=lmsans10-bold.otf]
+\setmonofont{lmmono10-regular.otf}[Scale=MatchLowercase]
+\usepackage{amsmath,amssymb}
+\providecommand{\mathscr}{\mathcal}
+\IfFileExists{spanish.ldf}{\usepackage[spanish,es-noshorthands,es-tabla]{babel}}{\usepackage{babel}\babelprovide[main,import]{spanish}}
+\usepackage{microtype,parskip}
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{xcolor,xurl}
+\usepackage{hyperref,bookmark}
+\usepackage{etoolbox,needspace}
+\setcounter{secnumdepth}{-\maxdimen}
+\setlength{\emergencystretch}{3em}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\newcounter{none}
+\AtBeginEnvironment{longtable}{\Needspace{8\baselineskip}\small}
+\pretocmd{\section}{\Needspace{5\baselineskip}}{}{}
+\pretocmd{\subsection}{\Needspace{7\baselineskip}}{}{}
+\pretocmd{\subsubsection}{\Needspace{6\baselineskip}}{}{}
+\urlstyle{same}
+
+\usepackage{graphicx}
+\providecommand{\pandocbounded}[1]{#1}
+
+\usepackage{float}
+
+\usepackage{unicode-math}
+\setmathfont{latinmodern-math.otf}
+\setmonofont{DejaVuSansMono.ttf}
+\setlength{\headheight}{14pt}
+\newcommand{\real}{\mathbb R}
+\providecommand{\passthrough}[1]{#1}
+\providecommand{\pandocbounded}[1]{#1}
+\providecommand{\dospacing}{}
+\hypersetup{pdfauthor={Juan Pablo Traverso Gianini},pdftitle={Suplemento formal de Particiones generadoras exactas en caminos y ciclos en grafos densos vértice-transitivos},pdflang={es-CL},colorlinks=true,linkcolor=blue,urlcolor=blue,citecolor=blue}
+\title{Suplemento formal de Particiones generadoras exactas en caminos y ciclos en grafos densos vértice-transitivos}
+\author{Juan Pablo Traverso Gianini\\\small Investigador independiente, Santiago, Chile\\\small \href{mailto:jtraverso@gmail.com}{\nolinkurl{jtraverso@gmail.com}} · ORCID \href{https://orcid.org/0009-0003-6068-4096}{0009-0003-6068-4096}}
+\date{}\begin{document}\raggedbottom\maketitle
+\begin{center}\textbf{Preprint 1.0 · 3 de diciembre de 2026}\\
+DOI \url{https://doi.org/10.5281/zenodo.24787861}\\
+\url{https://github.com/jtraverso/exact-spanning-partitions}\end{center}
+\subsection{Resumen}\label{resumen}
+
+El desarrollo en Lean verifica el enunciado cuantitativo del manuscrito para un anfitrión finito, conexo y vértice-transitivo. Para cada componente, el testigo da los vértices en el orden en que se recorren. Lean comprueba que cada paso usa una arista disponible y que las componentes cubren, sin repetición, todos los vértices restantes. Un testigo de ciclo incluye la arista de cierre. Las distancias entre marcas cuentan aristas.
+
+\href{https://github.com/jtraverso/exact-spanning-partitions/blob/main/preprints/DENSEVT/05_formalization/SL-A13-X06-Lean-v1.3.zip}{Proyecto Lean completo} · \href{https://github.com/jtraverso/exact-spanning-partitions/blob/main/preprints/DENSEVT/01_manuscript/dense-vt-spanning-partitions-es.pdf}{Manuscrito} · \href{https://github.com/jtraverso/exact-spanning-partitions/blob/main/publication/AUDIT.md}{Auditoría}
+
+\subsection{Correspondencia con el manuscrito}\label{correspondencia-con-el-manuscrito}
+
+Las quince declaraciones de esta sección pertenecen al espacio de nombres \texttt{DenseVTSpanning}. La auditoría de axiomas las enumera individualmente. El archivo de enunciados independientes y el módulo de la solución tienen conjuntos disjuntos de dependencias locales.
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{e12d\_proof} corresponde al Teorema 2.1. La partición preseleccionada admite toda solicitud compatible.
+\item
+  \texttt{e17\_proof} corresponde al Teorema 2.2. Los vértices de ramificación y las longitudes prescritas dan una subdivisión generadora.
+\item
+  \texttt{e18Upper\_proof} corresponde a los Teoremas 2.1 y 2.2. Las dos conclusiones comparten una partición, con el umbral de orden en sexta potencia y el presupuesto cúbico de fallas.
+\item
+  \texttt{e18Lower\_proof} corresponde a la Proposición 2.3. Las expansiones arbitrariamente grandes de ciclos impares descartan umbrales universales menores.
+\item
+  \texttt{x06\_anchored} corresponde al Corolario 2.4. Las componentes marcadas y ordinarias coexisten.
+\item
+  \texttt{anchorPhysical\_exact\_gaps} corresponde al Corolario 2.4. Las marcas consecutivas quedan a las distancias cíclicas prescritas, con una vuelta completa si hay una sola marca.
+\item
+  \texttt{x06\_short\_odd\_gaps\_impossible} corresponde a la sección 9.2. Una distancia impar menor que el ciclo de base es imposible entre marcas de una misma fibra.
+\item
+  \texttt{one\_spanning\_cycle\_of\_routes} corresponde a la sección 9.3. Una solicitud de un ciclo generador da un ciclo hamiltoniano.
+\item
+  \texttt{slA13\_hamiltonian\_five\_sixths} corresponde al Corolario 2.5. La cota de grado implica \texttt{SimpleGraph.IsHamiltonian} para todo anfitrión de orden suficientemente grande, con un umbral absoluto.
+\item
+  \texttt{review\_global\_fault\_budget} corresponde al Corolario 2.6. Contar cada arista eliminada una vez controla el presupuesto que depende de la partición, incluido el costo de reservar las raíces.
+\item
+  \texttt{review\_uniform} corresponde a los Teoremas 2.1 y 2.2 y los Corolarios 2.4, 2.7 y 2.8. Una sola partición y las mismas constantes sirven para caminos, subdivisiones, marcas y factores de ciclos. En los Corolarios 2.7 y 2.8, la declaración prueba la suficiencia. La necesidad se demuestra en el manuscrito contando, en cada componente alternante, los vértices que corresponden a cada parte.
+\item
+  \texttt{review\_hamiltonian\_all\_orders} corresponde al Corolario 2.5. Un coeficiente absoluto en la cota de grado absorbe la restricción para órdenes pequeños.
+\item
+  \texttt{review\_isolated\_survivor\_obstruction} corresponde a la Observación 8.1. Un vértice restante aislado impide un ciclo generador.
+\item
+  \texttt{review\_neighborhood\_cycle\_obstruction} corresponde a la Observación 8.1. Eliminar una vecindad completa deja una solicitud compatible de un ciclo sin realización bajo las hipótesis indicadas de orden y no bipartición.
+\item
+  \texttt{review\_linear\_fault\_obstruction} corresponde a la Observación 8.1. Para cada densidad del rango y ambos umbrales solicitados se obtiene una expansión con el grado indicado y la vecindad eliminada.
+\end{itemize}
+
+La interfaz \texttt{E18Upper}, reproducida en el Apéndice C, acota dos umbrales enteros multiplicados por la sexta potencia de la densidad. Elevarlos a la misma cota redondeada da el enunciado de la sección 2. El resultado \texttt{ReviewUniform} incluye las solicitudes marcadas y las de una componente. La tabla de la sección 4.3 registra las pérdidas de parámetros de la prueba escrita.
+
+\subsection{Verificaciones complementarias}\label{verificaciones-complementarias}
+
+En el prisma de cliques citado después del Corolario 2.6, \texttt{ConnectorPrism.surviving\_adj} identifica las aristas restantes y \texttt{ConnectorPrism.clique\_prism\_example} verifica que eliminar el emparejamiento vertical separa los bloques densos.
+
+En la Observación 8.1, \texttt{failedStar\_card} cuenta las aristas no dirigidas de la estrella eliminada y \texttt{failedStar\_blocks\_routes} excluye una partición generadora en componentes de orden al menos dos. La declaración \texttt{review\_linear\_edge\_fault\_obstruction} construye expansiones arbitrariamente grandes de ciclos impares donde eliminar la estrella impide realizar una solicitud compatible de un ciclo. La demostración escrita calcula el costo para cualquier partición admisible.
+
+En la sección 7.3, \texttt{disjoint\_surviving\_connectors} elige las aristas de conexión que sobreviven. La cota de carga por celda se obtiene de \texttt{connector\_incidences\_of\_type\_load}. En la sección 3.2, la admisibilidad del manuscrito se compara con la alcanzabilidad \texttt{SameLift} del predicado formalizado \texttt{Admissible}.
+
+\subsection{Trabajos anteriores y reproducción}\label{trabajos-anteriores-y-reproducciuxf3n}
+
+La colección anterior del autor contiene el intercambio en una sola escalera y un antecedente de muestreo robusto con fracción fija. Aquí realizamos varios intercambios en un ciclo generador para absorber caminos residuales y demostramos las estimaciones de tamaño exacto y de grados. \href{https://palomar-registry.org/entry?id=PALOMAR-2026-11-22-000032&version=1}{Registro de Palomar}
+
+El autor formalizó la parte de existencia de un ciclo hamiltoniano del teorema a densidad fija de Christofides, Hladký y Máthé. La prueba actual, uniforme en la densidad, usa módulos propios y Mathlib. \href{https://github.com/jtraverso/dense-vertex-transitive-hamiltonicity/tree/ec4ba5d3c380d73889c17dfc35a397427718756b}{Formalización anterior}
+
+El archivo fija Lean 4.35.0 y la revisión de Mathlib e incluye los módulos de prueba, el comparador y las instrucciones. Los registros de Lean, Comparator y Nanoda corresponden a la revisión \texttt{16979196fd60}. Cada ejemplo complementario tiene su propio registro. \href{https://github.com/jtraverso/exact-spanning-partitions/tree/main/preprints/DENSEVT/02_validation/lean}{Verificación} · \href{https://github.com/jtraverso/exact-spanning-partitions/blob/main/preprints/DENSEVT/04_integrity/SHA256SUMS}{Sumas SHA-256}
+\end{document}

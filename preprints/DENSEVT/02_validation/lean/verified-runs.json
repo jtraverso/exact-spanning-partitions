@@ -1,0 +1,21 @@
+{
+  "comparator": {
+    "conclusion": "success",
+    "head_sha": "16979196fd608b61940c073114761caed8b77001",
+    "html_url": "https://github.com/jtraverso/combinatorics-graph-theory-papers/actions/runs/47068463947",
+    "id": 47068463947,
+    "sha256": "ebff39f6ae7301df86e93669bae798815afa64fb441dc94c05467f5aca751c89",
+    "status": "completed",
+    "transcript": "comparator.log"
+  },
+  "kernel": {
+    "conclusion": "success",
+    "head_sha": "16979196fd608b61940c073114761caed8b77001",
+    "html_url": "https://github.com/jtraverso/combinatorics-graph-theory-papers/actions/runs/47068463866",
+    "id": 47068463866,
+    "sha256": "c7e8b0adf762fa2db975d5d63af8631fd18f64a70f04adadf4e733b15679437a",
+    "status": "completed",
+    "transcript": "review-axioms.txt"
+  },
+  "source_revision": "16979196fd608b61940c073114761caed8b77001"
+}

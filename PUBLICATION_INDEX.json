@@ -1,0 +1,25 @@
+{
+  "version": "1.0",
+  "edition": "Preprint",
+  "date": "2026-12-03",
+  "title": {
+    "en": "Exact spanning path and cycle partitions in dense vertex-transitive graphs",
+    "es": "Particiones generadoras exactas en caminos y ciclos en grafos densos vértice-transitivos"
+  },
+  "author": {
+    "name": "Juan Pablo Traverso Gianini",
+    "orcid": "0009-0003-6068-4096"
+  },
+  "repository": "https://github.com/jtraverso/exact-spanning-partitions",
+  "canonical_language": "en",
+  "manuscript_stem": "preprints/DENSEVT/01_manuscript/dense-vt-spanning-partitions",
+  "companion_stem": "preprints/DENSEVT/05_formalization/companion",
+  "formalization": {
+    "archive": "preprints/DENSEVT/05_formalization/SL-A13-X06-Lean-v1.3.zip",
+    "sha256": "6f309605ec19efab93e35f3ee719eabf32df12647f5e09934c981204ccd4823e",
+    "source_revision": "16979196fd608b61940c073114761caed8b77001",
+    "lean": "leanprover/lean4:v4.35.0",
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "doi": "10.5281/zenodo.24787861"
+}

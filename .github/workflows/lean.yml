@@ -1,0 +1,57 @@
+name: Pinned Lean verification
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify and extract the proof archive
+        run: |
+          set -euo pipefail
+          archive=preprints/DENSEVT/05_formalization/SL-A13-X06-Lean-v1.3.zip
+          echo "6f309605ec19efab93e35f3ee719eabf32df12647f5e09934c981204ccd4823e  $archive" | sha256sum -c
+          unzip -q "$archive" -d "$RUNNER_TEMP"
+          cd "$RUNNER_TEMP/SL-A13-X06-Lean-v1.3"
+          sha256sum -c --quiet SHA256SUMS
+      - name: Compile and check the twenty declarations
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/SL-A13-X06-Lean-v1.3/formal"
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh |
+            sh -s -- -y --default-toolchain none
+          export PATH="$HOME/.elan/bin:$PATH"
+          lean --version | tee "$RUNNER_TEMP/toolchain.txt"
+          grep -F 'version 4.35.0,' "$RUNNER_TEMP/toolchain.txt"
+          lake exe cache get
+          test "$(git -C .lake/packages/mathlib rev-parse HEAD)" = 56a005855ea17e0b0958f73ec801ae140b0a1679
+          lake build SL_ReviewCorollaries SL_ReviewFaultObstruction SL_Lower
+          check_audit() {
+            lake env lean "$1" | tee "$RUNNER_TEMP/$2.txt"
+            python3 check_axioms.py "$1" "$RUNNER_TEMP/$2.txt"
+          }
+          check_audit AuditReview.lean review-axioms
+          check_audit ../evidence/connector-prism/ConnectorPrism.lean prism-axioms
+          check_audit ../evidence/edge-fault/SL_EdgeFaultRemark.lean edge-fault-axioms
+          tar -C .lake/build/lib -czf "$RUNNER_TEMP/lean-project-modules.tar.gz" lean
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lean-verification
+          path: |
+            ${{ runner.temp }}/toolchain.txt
+            ${{ runner.temp }}/review-axioms.txt
+            ${{ runner.temp }}/prism-axioms.txt
+            ${{ runner.temp }}/edge-fault-axioms.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lean-project-modules
+          path: ${{ runner.temp }}/lean-project-modules.tar.gz
+          retention-days: 7

@@ -1,0 +1,28 @@
+{
+  "artifact_digest": "sha256:53029b180ee16c172606758f895a414952555d477e6947dd297c5ae3968779ee",
+  "artifact_id": 15707216509,
+  "artifact_name": "edge-fault-kernel-evidence",
+  "attempt": 1,
+  "audited_declarations": [
+    "DenseVTSpanning.failedStar_card",
+    "DenseVTSpanning.failedStar_blocks_routes",
+    "DenseVTSpanning.review_linear_edge_fault_obstruction"
+  ],
+  "conclusion": "success",
+  "git_blob_ids": {
+    "SL_EdgeFaultRemark.lean": "ba9db6a2e3785f3177e333e3da0defea54805927",
+    "sl-a13-edge-remark.yml": "5a294e55e68c07f53d8242e9cc3cbd2757a463f6"
+  },
+  "head_sha": "d0c3a94b5c5747c65d00c4346bdefd26d2fc4651",
+  "html_url": "https://github.com/jtraverso/combinatorics-graph-theory-papers/actions/runs/47082015414",
+  "id": 47082015414,
+  "job_id": 144168111502,
+  "sha256": {
+    "SL_EdgeFaultRemark.lean": "8947757791140ddeaa6bd8292647b96bb3757bc08f634716d6ae72c43c6cdc99",
+    "edge-fault-axioms.txt": "2389a9af7e257ea467039f5d646814800d153a34c29a5ee0352a4d197a7005f8",
+    "sl-a13-edge-remark.yml": "5b7808bc2fb2bc40876276dcf0584da70383b1beec32328d0e10dbf926b252ea",
+    "toolchain.txt": "eb22144228dd41cd51a0c84af4f976cd0cef473102dcf99b60be756b11f2b95a"
+  },
+  "status": "completed",
+  "updated_at": "2026-12-03T10:07:31Z"
+}
