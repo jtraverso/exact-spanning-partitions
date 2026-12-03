@@ -1,0 +1,27 @@
+{
+  "challenge_module": "SL_ReviewChallenge",
+  "solution_module": "SL_ReviewSolution",
+  "theorem_names": [
+    "DenseVTSpanning.e12d_proof",
+    "DenseVTSpanning.e17_proof",
+    "DenseVTSpanning.e18Upper_proof",
+    "DenseVTSpanning.e18Lower_proof",
+    "DenseVTSpanning.x06_anchored",
+    "DenseVTSpanning.anchorPhysical_exact_gaps",
+    "DenseVTSpanning.x06_short_odd_gaps_impossible",
+    "DenseVTSpanning.one_spanning_cycle_of_routes",
+    "DenseVTSpanning.slA13_hamiltonian_five_sixths",
+    "DenseVTSpanning.review_global_fault_budget",
+    "DenseVTSpanning.review_uniform",
+    "DenseVTSpanning.review_hamiltonian_all_orders",
+    "DenseVTSpanning.review_isolated_survivor_obstruction",
+    "DenseVTSpanning.review_neighborhood_cycle_obstruction",
+    "DenseVTSpanning.review_linear_fault_obstruction"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

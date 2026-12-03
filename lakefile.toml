@@ -1,0 +1,743 @@
+name = "dense_vt_spanning_linkage"
+version = "0.1.0"
+defaultTargets = ["SL_Challenge", "SL_Hall", "SL_Incidence", "SL_Budgets", "SL_OddWalk", "SL_Blowup", "SL_Lower", "SL_SubBudget", "SL_Select", "SL_SubRequest", "SL_Splice", "SL_Subdivision", "SL_QuantitativeReduction", "SL_CutRectangle", "SL_Permutation", "SL_Lopsided", "SL_PermutationLLL", "SL_OrbitAvoid", "SL_DependenceBudget", "SL_PermutationLoads", "SL_BlockAssignments", "SL_BlockUniform", "SL_Simultaneous", "SL_WithoutReplacement", "SL_FiniteTails", "SL_ConditionalPermutation", "SL_ConditionalTails", "SL_RectangleRestriction", "SL_RectangleAnchors", "SL_RectangleReconstruction", "SL_RectangleWitness", "SL_RankedWitness", "SL_IncludedPosition", "SL_SamplingBudget", "SL_InvariantCuts", "SL_RectangleMatching", "SL_CoreCount", "SL_SheetProjection", "SL_LayerAssembly", "SL_PinnedSampling", "SL_PinCoarsening", "SL_PairedBalance", "SL_CoverStructure", "SL_AdaptiveDegrees", "SL_RobustGrowth", "SL_ExpanderSeed", "SL_OrbitBlocks", "SL_OrbitBoundary", "SL_CoverHost", "SL_OrbitComponents", "SL_SeparatorAtoms", "SL_SeparatorTransport", "SL_OrbitCopies", "SL_AtomConnectivity", "SL_CHSBlocks", "SL_StrongCover", "SL_StrongPartition", "SL_RectanglePositions", "SL_RectangleIndicators", "SL_AdaptiveWitness", "SL_PositionUnion", "SL_PositionWeights", "SL_RankedComparisonTails", "SL_RectangleInclusion", "SL_GlobalLayerSampling", "SL_HostLayerMargins", "SL_JointLayerBudget", "SL_PhysicalLossBudget", "SL_SixthLayerScale", "SL_SixthLayerThreshold", "SL_BoundaryProjection", "SL_CoreProtectedMatching", "SL_HostCoreRectangles", "SL_PhysicalSheetCuts", "SL_SheetCutCount", "SL_FreePoolDegrees", "SL_MatchedFreePool", "SL_MatchedSheetConstruction", "SL_MatchingDiagonal", "SL_PhysicalLayerSource", "SL_PhysicalSheets", "SL_DecodeLayer", "SL_JointLayerGood", "SL_JointLayerTails", "SL_SimultaneousLayers", "SL_CoreRectangleParameters", "SL_FreePoolRectangles", "SL_OrdinarySheetLayers", "SL_PhysicalBlockScale", "SL_PhysicalGoodLayers", "SL_PhysicalSheetScale", "SL_ProjectedLayerCertificate", "SL_ProtectedPoolCount", "SL_ProtectedSheetLayers", "SL_SubpoolSixthLayers", "SL_PairedPhysicalDecode", "SL_PairedRouteDecode", "SL_ResidualQuotas", "SL_TerminalShifts", "SL_BinaryMargins", "SL_FractionalQuotas", "SL_RoundTransport", "SL_BoundedSignedFlow", "SL_DisjointShortRoutes", "SL_ProjectedShortRoute", "SL_RobustRouteLayers", "SL_RobustShortRoutes", "SL_CoarseConnectorTree", "SL_ConnectorGauge", "SL_ConnectorLoads", "SL_ConnectorRoom", "SL_DisjointConnectors", "SL_PairedConnectorSupport", "SL_PhysicalConnector", "SL_PhysicalConnectorTypes", "SL_PhysicalGaugedColumns", "SL_RealizePhysicalTypes", "SL_SignedConnectorKernel", "SL_BlockDefects", "SL_GaugedRequest", "SL_PairedRequestConnectors", "SL_PairedRequestFlow", "SL_QuotientColumns", "SL_QuotientTree", "SL_RequestConnectorBudget", "SL_RequestSigns", "SL_RouterSheetSampling", "SL_RouterSheetWindow", "SL_SignedAllocation", "SL_AllocationScales", "SL_FreeOrderTransport", "SL_OrdinaryFreeOrders", "SL_PairedFreeOrders", "SL_PairedOrderMargins", "SL_RouterGlobalLoss", "SL_SplitMatchingOrders", "SL_SplitRouterLayers", "SL_PrefactorSwitch", "SL_PrescribedFactor", "SL_PrefactorGrowth", "SL_PrefactorCycles", "SL_LadderEndpoints", "SL_LongCycleFactor", "SL_RungCycle", "SL_ResidualPhysicalFactor", "SL_ResidualCycleAssignment", "SL_LadderSwitch", "SL_ResidualPorts", "SL_PhysicalLadders", "SL_LadderOrder", "SL_RungBudget", "SL_LastPairLinkage", "SL_SixthLinkageScale", "SL_LinkageScale", "SL_AbsorbResidualPaths", "SL_AnchoredLinkageBudget", "SL_AnchoredSampleLinkage", "SL_AuxiliaryClosingEdges", "SL_CircuitAssembly", "SL_ComponentTerminals", "SL_ConnectorVisitOrder", "SL_ContractedRectangle", "SL_CyclesToPaths", "SL_DartPieceAssembly", "SL_HamiltonScale", "SL_HostTerminalEuler", "SL_LadderRungData", "SL_LocalHamilton", "SL_LocalSpanningLinkage", "SL_MatchedLayerHamilton", "SL_MatchedLayerLinkage", "SL_NarrowLayerSampling", "SL_NarrowSheetWindow", "SL_OrdinaryAnchoredLinkage", "SL_OrdinaryPlan", "SL_OrdinaryPlanLoads", "SL_OrdinaryRequestConnectors", "SL_OrdinaryRequestQuotas", "SL_PairedPathPartition", "SL_PairedPlanLoads", "SL_PairedQuotaBudget", "SL_PairedQuotaColumns", "SL_PairedRequestCharges", "SL_PairedRequestQuotas", "SL_PairedTerminalGroups", "SL_QuantitativePathReduction", "SL_RectangleHamilton", "SL_RequestEndLists", "SL_RequestVisitOrders", "SL_ResidualLayerOrders", "SL_ResidualReservationBudget", "SL_ResidualSheetAssembly", "SL_ResidualSingletons", "SL_ResidualTerminalPairs", "SL_SampledIndexLinkage", "SL_SpanningListDecode", "SL_TerminalDartMerge", "SL_TerminalEuler", "SL_UniformLinkage", "SL_VirtualConnectorCut", "SL_VisitPartition", "SL_VisitEndpointInjectivity", "SL_VisitBlockFibers", "SL_VisitLoadBudget", "SL_RequestBlockAssembly", "SL_PairedVisitImbalance", "SL_OrdinaryVisitSamples", "SL_OrdinaryVisitSampleAssembly", "SL_OrdinaryVisitLoss", "SL_OrdinaryHostRouting", "SL_StrongPairedReduction", "SL_RestoreShiftedVisits", "SL_PairedAnchoredPhysicalLinkage", "SL_PairedShiftedLinkage", "SL_PairedVisitAnchorBudget", "SL_ProtectedPairTerminals", "SL_PairedVisitReservations", "SL_PairedVisitRouter", "SL_PairedVisitAssembly", "SL_PairedVisitSamples", "SL_PairedHostVisitBounds", "SL_VisitSubpoolRoom", "SL_PairedBlockData", "SL_PairedVisitMatching", "SL_PairedHostRouting", "SL_ZeroLossMatching", "SL_MatchingCharges", "SL_ZeroLossUniform", "SL_CloseAnchoredPaths", "SL_AnchorAssembly", "SL_AnchorCount", "SL_AnchorData", "SL_AnchorGaps", "SL_AnchorNeighbours", "SL_AnchorObstruction", "SL_AnchorRequest", "SL_AnchorScale", "SL_AnchorUniform", "SL_ManuscriptHamilton"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+
+[[lean_lib]]
+name = "SL_Challenge"
+
+[[lean_lib]]
+name = "SL_Hall"
+
+[[lean_lib]]
+name = "SL_Incidence"
+
+[[lean_lib]]
+name = "SL_Budgets"
+
+[[lean_lib]]
+name = "SL_OddWalk"
+
+[[lean_lib]]
+name = "SL_Blowup"
+
+[[lean_lib]]
+name = "SL_Lower"
+
+[[lean_lib]]
+name = "SL_SubBudget"
+
+[[lean_lib]]
+name = "SL_Select"
+
+[[lean_lib]]
+name = "SL_SubRequest"
+
+[[lean_lib]]
+name = "SL_Splice"
+
+[[lean_lib]]
+name = "SL_Subdivision"
+
+[[lean_lib]]
+name = "SL_QuantitativeReduction"
+
+[[lean_lib]]
+name = "SL_CutRectangle"
+
+[[lean_lib]]
+name = "SL_Permutation"
+
+[[lean_lib]]
+name = "SL_Lopsided"
+
+[[lean_lib]]
+name = "SL_PermutationLLL"
+
+[[lean_lib]]
+name = "SL_OrbitAvoid"
+
+[[lean_lib]]
+name = "SL_DependenceBudget"
+
+[[lean_lib]]
+name = "SL_PermutationLoads"
+
+[[lean_lib]]
+name = "SL_BlockAssignments"
+
+[[lean_lib]]
+name = "SL_BlockUniform"
+
+[[lean_lib]]
+name = "SL_Simultaneous"
+
+[[lean_lib]]
+name = "SL_WithoutReplacement"
+
+[[lean_lib]]
+name = "SL_FiniteTails"
+
+[[lean_lib]]
+name = "SL_ConditionalPermutation"
+
+[[lean_lib]]
+name = "SL_ConditionalTails"
+
+[[lean_lib]]
+name = "SL_RectangleRestriction"
+
+[[lean_lib]]
+name = "SL_RectangleAnchors"
+
+[[lean_lib]]
+name = "SL_RectangleReconstruction"
+
+[[lean_lib]]
+name = "SL_RectangleWitness"
+
+[[lean_lib]]
+name = "SL_RankedWitness"
+
+[[lean_lib]]
+name = "SL_IncludedPosition"
+
+[[lean_lib]]
+name = "SL_SamplingBudget"
+
+[[lean_lib]]
+name = "SL_InvariantCuts"
+
+[[lean_lib]]
+name = "SL_RectangleMatching"
+
+[[lean_lib]]
+name = "SL_CoreCount"
+
+[[lean_lib]]
+name = "SL_SheetProjection"
+
+[[lean_lib]]
+name = "SL_LayerAssembly"
+
+[[lean_lib]]
+name = "SL_PinnedSampling"
+
+[[lean_lib]]
+name = "SL_PinCoarsening"
+
+[[lean_lib]]
+name = "SL_PairedBalance"
+
+[[lean_lib]]
+name = "SL_CoverStructure"
+
+[[lean_lib]]
+name = "SL_AdaptiveDegrees"
+
+[[lean_lib]]
+name = "SL_RobustGrowth"
+
+[[lean_lib]]
+name = "SL_ExpanderSeed"
+
+[[lean_lib]]
+name = "SL_OrbitBlocks"
+
+[[lean_lib]]
+name = "SL_OrbitBoundary"
+
+[[lean_lib]]
+name = "SL_CoverHost"
+
+[[lean_lib]]
+name = "SL_OrbitComponents"
+
+[[lean_lib]]
+name = "SL_SeparatorAtoms"
+
+[[lean_lib]]
+name = "SL_SeparatorTransport"
+
+[[lean_lib]]
+name = "SL_OrbitCopies"
+
+[[lean_lib]]
+name = "SL_AtomConnectivity"
+
+[[lean_lib]]
+name = "SL_CHSBlocks"
+
+[[lean_lib]]
+name = "SL_StrongCover"
+
+[[lean_lib]]
+name = "SL_StrongPartition"
+
+[[lean_lib]]
+name = "SL_RectanglePositions"
+
+[[lean_lib]]
+name = "SL_RectangleIndicators"
+
+[[lean_lib]]
+name = "SL_AdaptiveWitness"
+
+[[lean_lib]]
+name = "SL_PositionUnion"
+
+[[lean_lib]]
+name = "SL_PositionWeights"
+
+[[lean_lib]]
+name = "SL_RankedComparisonTails"
+
+[[lean_lib]]
+name = "SL_RectangleInclusion"
+
+[[lean_lib]]
+name = "SL_GlobalLayerSampling"
+
+[[lean_lib]]
+name = "SL_HostLayerMargins"
+
+[[lean_lib]]
+name = "SL_JointLayerBudget"
+
+[[lean_lib]]
+name = "SL_PhysicalLossBudget"
+
+[[lean_lib]]
+name = "SL_SixthLayerScale"
+
+[[lean_lib]]
+name = "SL_SixthLayerThreshold"
+
+[[lean_lib]]
+name = "SL_BoundaryProjection"
+
+[[lean_lib]]
+name = "SL_CoreProtectedMatching"
+
+[[lean_lib]]
+name = "SL_HostCoreRectangles"
+
+[[lean_lib]]
+name = "SL_PhysicalSheetCuts"
+
+[[lean_lib]]
+name = "SL_SheetCutCount"
+
+[[lean_lib]]
+name = "SL_FreePoolDegrees"
+
+[[lean_lib]]
+name = "SL_MatchedFreePool"
+
+[[lean_lib]]
+name = "SL_MatchedSheetConstruction"
+
+[[lean_lib]]
+name = "SL_MatchingDiagonal"
+
+[[lean_lib]]
+name = "SL_PhysicalLayerSource"
+
+[[lean_lib]]
+name = "SL_PhysicalSheets"
+
+[[lean_lib]]
+name = "SL_DecodeLayer"
+
+[[lean_lib]]
+name = "SL_JointLayerGood"
+
+[[lean_lib]]
+name = "SL_JointLayerTails"
+
+[[lean_lib]]
+name = "SL_SimultaneousLayers"
+
+[[lean_lib]]
+name = "SL_CoreRectangleParameters"
+
+[[lean_lib]]
+name = "SL_FreePoolRectangles"
+
+[[lean_lib]]
+name = "SL_OrdinarySheetLayers"
+
+[[lean_lib]]
+name = "SL_PhysicalBlockScale"
+
+[[lean_lib]]
+name = "SL_PhysicalGoodLayers"
+
+[[lean_lib]]
+name = "SL_PhysicalSheetScale"
+
+[[lean_lib]]
+name = "SL_ProjectedLayerCertificate"
+
+[[lean_lib]]
+name = "SL_ProtectedPoolCount"
+
+[[lean_lib]]
+name = "SL_ProtectedSheetLayers"
+
+[[lean_lib]]
+name = "SL_SubpoolSixthLayers"
+
+[[lean_lib]]
+name = "SL_PairedPhysicalDecode"
+
+[[lean_lib]]
+name = "SL_PairedRouteDecode"
+
+[[lean_lib]]
+name = "SL_ResidualQuotas"
+
+[[lean_lib]]
+name = "SL_TerminalShifts"
+
+[[lean_lib]]
+name = "SL_BinaryMargins"
+
+[[lean_lib]]
+name = "SL_FractionalQuotas"
+
+[[lean_lib]]
+name = "SL_RoundTransport"
+
+[[lean_lib]]
+name = "SL_BoundedSignedFlow"
+
+[[lean_lib]]
+name = "SL_DisjointShortRoutes"
+
+[[lean_lib]]
+name = "SL_ProjectedShortRoute"
+
+[[lean_lib]]
+name = "SL_RobustRouteLayers"
+
+[[lean_lib]]
+name = "SL_RobustShortRoutes"
+
+[[lean_lib]]
+name = "SL_CoarseConnectorTree"
+
+[[lean_lib]]
+name = "SL_ConnectorGauge"
+
+[[lean_lib]]
+name = "SL_ConnectorLoads"
+
+[[lean_lib]]
+name = "SL_ConnectorRoom"
+
+[[lean_lib]]
+name = "SL_DisjointConnectors"
+
+[[lean_lib]]
+name = "SL_PairedConnectorSupport"
+
+[[lean_lib]]
+name = "SL_PhysicalConnector"
+
+[[lean_lib]]
+name = "SL_PhysicalConnectorTypes"
+
+[[lean_lib]]
+name = "SL_PhysicalGaugedColumns"
+
+[[lean_lib]]
+name = "SL_RealizePhysicalTypes"
+
+[[lean_lib]]
+name = "SL_SignedConnectorKernel"
+
+[[lean_lib]]
+name = "SL_BlockDefects"
+
+[[lean_lib]]
+name = "SL_GaugedRequest"
+
+[[lean_lib]]
+name = "SL_PairedRequestConnectors"
+
+[[lean_lib]]
+name = "SL_PairedRequestFlow"
+
+[[lean_lib]]
+name = "SL_QuotientColumns"
+
+[[lean_lib]]
+name = "SL_QuotientTree"
+
+[[lean_lib]]
+name = "SL_RequestConnectorBudget"
+
+[[lean_lib]]
+name = "SL_RequestSigns"
+
+[[lean_lib]]
+name = "SL_RouterSheetSampling"
+
+[[lean_lib]]
+name = "SL_RouterSheetWindow"
+
+[[lean_lib]]
+name = "SL_SignedAllocation"
+
+[[lean_lib]]
+name = "SL_AllocationScales"
+
+[[lean_lib]]
+name = "SL_FreeOrderTransport"
+
+[[lean_lib]]
+name = "SL_OrdinaryFreeOrders"
+
+[[lean_lib]]
+name = "SL_PairedFreeOrders"
+
+[[lean_lib]]
+name = "SL_PairedOrderMargins"
+
+[[lean_lib]]
+name = "SL_RouterGlobalLoss"
+
+[[lean_lib]]
+name = "SL_SplitMatchingOrders"
+
+[[lean_lib]]
+name = "SL_SplitRouterLayers"
+
+[[lean_lib]]
+name = "SL_PrefactorSwitch"
+
+[[lean_lib]]
+name = "SL_PrescribedFactor"
+
+[[lean_lib]]
+name = "SL_PrefactorGrowth"
+
+[[lean_lib]]
+name = "SL_PrefactorCycles"
+
+[[lean_lib]]
+name = "SL_LadderEndpoints"
+
+[[lean_lib]]
+name = "SL_LongCycleFactor"
+
+[[lean_lib]]
+name = "SL_RungCycle"
+
+[[lean_lib]]
+name = "SL_ResidualPhysicalFactor"
+
+[[lean_lib]]
+name = "SL_ResidualCycleAssignment"
+
+[[lean_lib]]
+name = "SL_LadderSwitch"
+
+[[lean_lib]]
+name = "SL_ResidualPorts"
+
+[[lean_lib]]
+name = "SL_PhysicalLadders"
+
+[[lean_lib]]
+name = "SL_LadderOrder"
+
+[[lean_lib]]
+name = "SL_RungBudget"
+
+[[lean_lib]]
+name = "SL_LastPairLinkage"
+
+[[lean_lib]]
+name = "SL_SixthLinkageScale"
+
+[[lean_lib]]
+name = "SL_LinkageScale"
+
+[[lean_lib]]
+name = "SL_AbsorbResidualPaths"
+
+[[lean_lib]]
+name = "SL_AnchoredLinkageBudget"
+
+[[lean_lib]]
+name = "SL_AnchoredSampleLinkage"
+
+[[lean_lib]]
+name = "SL_AuxiliaryClosingEdges"
+
+[[lean_lib]]
+name = "SL_CircuitAssembly"
+
+[[lean_lib]]
+name = "SL_ComponentTerminals"
+
+[[lean_lib]]
+name = "SL_ConnectorVisitOrder"
+
+[[lean_lib]]
+name = "SL_ContractedRectangle"
+
+[[lean_lib]]
+name = "SL_CyclesToPaths"
+
+[[lean_lib]]
+name = "SL_DartPieceAssembly"
+
+[[lean_lib]]
+name = "SL_HamiltonScale"
+
+[[lean_lib]]
+name = "SL_HostTerminalEuler"
+
+[[lean_lib]]
+name = "SL_LadderRungData"
+
+[[lean_lib]]
+name = "SL_LocalHamilton"
+
+[[lean_lib]]
+name = "SL_LocalSpanningLinkage"
+
+[[lean_lib]]
+name = "SL_MatchedLayerHamilton"
+
+[[lean_lib]]
+name = "SL_MatchedLayerLinkage"
+
+[[lean_lib]]
+name = "SL_NarrowLayerSampling"
+
+[[lean_lib]]
+name = "SL_NarrowSheetWindow"
+
+[[lean_lib]]
+name = "SL_OrdinaryAnchoredLinkage"
+
+[[lean_lib]]
+name = "SL_OrdinaryPlan"
+
+[[lean_lib]]
+name = "SL_OrdinaryPlanLoads"
+
+[[lean_lib]]
+name = "SL_OrdinaryRequestConnectors"
+
+[[lean_lib]]
+name = "SL_OrdinaryRequestQuotas"
+
+[[lean_lib]]
+name = "SL_PairedPathPartition"
+
+[[lean_lib]]
+name = "SL_PairedPlanLoads"
+
+[[lean_lib]]
+name = "SL_PairedQuotaBudget"
+
+[[lean_lib]]
+name = "SL_PairedQuotaColumns"
+
+[[lean_lib]]
+name = "SL_PairedRequestCharges"
+
+[[lean_lib]]
+name = "SL_PairedRequestQuotas"
+
+[[lean_lib]]
+name = "SL_PairedTerminalGroups"
+
+[[lean_lib]]
+name = "SL_QuantitativePathReduction"
+
+[[lean_lib]]
+name = "SL_RectangleHamilton"
+
+[[lean_lib]]
+name = "SL_RequestEndLists"
+
+[[lean_lib]]
+name = "SL_RequestVisitOrders"
+
+[[lean_lib]]
+name = "SL_ResidualLayerOrders"
+
+[[lean_lib]]
+name = "SL_ResidualReservationBudget"
+
+[[lean_lib]]
+name = "SL_ResidualSheetAssembly"
+
+[[lean_lib]]
+name = "SL_ResidualSingletons"
+
+[[lean_lib]]
+name = "SL_ResidualTerminalPairs"
+
+[[lean_lib]]
+name = "SL_SampledIndexLinkage"
+
+[[lean_lib]]
+name = "SL_SpanningListDecode"
+
+[[lean_lib]]
+name = "SL_TerminalDartMerge"
+
+[[lean_lib]]
+name = "SL_TerminalEuler"
+
+[[lean_lib]]
+name = "SL_UniformLinkage"
+
+[[lean_lib]]
+name = "SL_VirtualConnectorCut"
+
+[[lean_lib]]
+name = "SL_VisitPartition"
+
+[[lean_lib]]
+name = "SL_VisitEndpointInjectivity"
+
+[[lean_lib]]
+name = "SL_VisitBlockFibers"
+
+[[lean_lib]]
+name = "SL_VisitLoadBudget"
+
+[[lean_lib]]
+name = "SL_RequestBlockAssembly"
+
+[[lean_lib]]
+name = "SL_PairedVisitImbalance"
+
+[[lean_lib]]
+name = "SL_OrdinaryVisitSamples"
+
+[[lean_lib]]
+name = "SL_OrdinaryVisitSampleAssembly"
+
+[[lean_lib]]
+name = "SL_OrdinaryVisitLoss"
+
+[[lean_lib]]
+name = "SL_OrdinaryHostRouting"
+
+[[lean_lib]]
+name = "SL_StrongPairedReduction"
+
+[[lean_lib]]
+name = "SL_RestoreShiftedVisits"
+
+[[lean_lib]]
+name = "SL_PairedAnchoredPhysicalLinkage"
+
+[[lean_lib]]
+name = "SL_PairedShiftedLinkage"
+
+[[lean_lib]]
+name = "SL_PairedVisitAnchorBudget"
+
+[[lean_lib]]
+name = "SL_ProtectedPairTerminals"
+
+[[lean_lib]]
+name = "SL_PairedVisitReservations"
+
+[[lean_lib]]
+name = "SL_PairedVisitRouter"
+
+[[lean_lib]]
+name = "SL_PairedVisitAssembly"
+
+[[lean_lib]]
+name = "SL_PairedVisitSamples"
+
+[[lean_lib]]
+name = "SL_PairedHostVisitBounds"
+
+[[lean_lib]]
+name = "SL_VisitSubpoolRoom"
+
+[[lean_lib]]
+name = "SL_PairedBlockData"
+
+[[lean_lib]]
+name = "SL_PairedVisitMatching"
+
+[[lean_lib]]
+name = "SL_PairedHostRouting"
+
+[[lean_lib]]
+name = "SL_ZeroLossMatching"
+
+[[lean_lib]]
+name = "SL_ZeroLossUniform"
+
+[[lean_lib]]
+name = "SL_MatchingCharges"
+
+[[lean_lib]]
+name = "SL_CloseAnchoredPaths"
+
+[[lean_lib]]
+name = "SL_AnchorAssembly"
+
+[[lean_lib]]
+name = "SL_AnchorCount"
+
+[[lean_lib]]
+name = "SL_AnchorData"
+
+[[lean_lib]]
+name = "SL_AnchorGaps"
+
+[[lean_lib]]
+name = "SL_AnchorNeighbours"
+
+[[lean_lib]]
+name = "SL_AnchorObstruction"
+
+[[lean_lib]]
+name = "SL_AnchorRequest"
+
+[[lean_lib]]
+name = "SL_AnchorScale"
+
+[[lean_lib]]
+name = "SL_AnchorUniform"
+
+[[lean_lib]]
+name = "SL_ManuscriptHamilton"
+
+[[lean_lib]]
+name = "SL_ReviewCorollaries"
+
+[[lean_lib]]
+name = "SL_ReviewFaultObstruction"
+
+[[lean_lib]]
+name = "SL_F03Statements"
+
+[[lean_lib]]
+name = "SL_ReviewChallenge"
+
+[[lean_lib]]
+name = "SL_ReviewSolution"
+
+[[lean_lib]]
+name = "SL_ReviewSolutionInterface"

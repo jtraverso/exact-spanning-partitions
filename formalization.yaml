@@ -1,0 +1,113 @@
+version: v0.4
+project:
+  name: Exact spanning path and cycle partitions in dense vertex-transitive graphs
+  description: >-
+    In a connected vertex-transitive graph of degree at least αn, a block partition chosen before the faults
+    and requests supports a spanning partition into paths and cycles of prescribed orders with prescribed
+    path endpoints. Orders of at least the ceiling of Cα⁻⁶ suffice under a combined fault budget of cα³n,
+    for absolute positive constants and 0 < α ≤ 1/2. In bipartite hosts the requests obey parity and balance
+    conditions. The same partition supports rooted spanning subdivisions. Further declarations cover marked
+    cycles, Hamiltonicity and obstructions.
+  authors: [Juan Pablo Traverso Gianini]
+  responsible_maintainers: [Juan Pablo Traverso Gianini]
+  license: Apache-2.0
+classification:
+  arxiv: [math.CO]
+  msc2020: [05C38, 05C25, 05C45, 05C70]
+sources:
+  - title: Exact spanning path and cycle partitions in dense vertex-transitive graphs
+    authors: [Juan Pablo Traverso Gianini]
+    type: preprint
+    id: https://doi.org/10.5281/zenodo.24787861
+    location: Theorems 2.1 and 2.2, Proposition 2.3, Corollaries 2.4–2.8 and Observation 8.1
+    relationship: formalizes
+    author_endorsement: participated
+status:
+  scope: Fifteen declarations from the published Comparator inventory.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+automation:
+  methods:
+    - method: agent
+      models: [ChatGPT/Codex (OpenAI), Claude (Anthropic)]
+      framework: Author-directed mathematical research and formal verification
+      tool_setup: Lean 4.35.0, pinned mathlib, Comparator and Nanoda.
+      cost:
+        wall_time: not tracked
+        spend_usd: not tracked
+        hardware: not tracked
+      prompting_notes: Both model families assisted with exploring and checking arguments and preparing the manuscript.
+  spend_usd: not tracked
+fidelity:
+  divergences: >-
+    The preprint archive also contains five supplementary kernel-checked statements that are outside the
+    fifteen compared here. For Corollaries 2.7 and 2.8 the uniform declaration supplies sufficiency.
+    The written bipartite necessity argument counts the vertices of each part.
+review:
+  status: agent-reviewed
+  reviewers: [OpenAI Codex]
+  notes: The source comparison and axiom inventories are recorded in the published audit and formal companion.
+alignment:
+  namespace: DenseVTSpanning
+  statements:
+    - source: "Theorem 2.1"
+      lean: DenseVTSpanning.e12d_proof
+      module: SL_ReviewChallenge
+      status: proved
+    - source: "Theorem 2.2"
+      lean: DenseVTSpanning.e17_proof
+      module: SL_ReviewChallenge
+      status: proved
+    - source: "Theorems 2.1 and 2.2"
+      lean: DenseVTSpanning.e18Upper_proof
+      module: SL_ReviewChallenge
+      status: proved
+    - source: "Proposition 2.3"
+      lean: DenseVTSpanning.e18Lower_proof
+      module: SL_ReviewChallenge
+      status: proved
+    - source: "Corollary 2.4"
+      lean: DenseVTSpanning.x06_anchored
+      module: SL_ReviewChallenge
+      status: proved
+    - source: "Corollary 2.4"
+      lean: DenseVTSpanning.anchorPhysical_exact_gaps
+      module: SL_ReviewChallenge
+      status: proved
+    - source: "\u00a79.2"
+      lean: DenseVTSpanning.x06_short_odd_gaps_impossible
+      module: SL_ReviewChallenge
+      status: proved
+    - source: "\u00a79.3"
+      lean: DenseVTSpanning.one_spanning_cycle_of_routes
+      module: SL_ReviewChallenge
+      status: proved
+    - source: "Corollary 2.5"
+      lean: DenseVTSpanning.slA13_hamiltonian_five_sixths
+      module: SL_ReviewChallenge
+      status: proved
+    - source: "Corollary 2.6"
+      lean: DenseVTSpanning.review_global_fault_budget
+      module: SL_ReviewChallenge
+      status: proved
+    - source: "Theorems 2.1 and 2.2, Corollaries 2.4, 2.7 and 2.8"
+      lean: DenseVTSpanning.review_uniform
+      module: SL_ReviewChallenge
+      status: proved
+    - source: "Corollary 2.5"
+      lean: DenseVTSpanning.review_hamiltonian_all_orders
+      module: SL_ReviewChallenge
+      status: proved
+    - source: "Observation 8.1 (vertex faults)"
+      lean: DenseVTSpanning.review_isolated_survivor_obstruction
+      module: SL_ReviewChallenge
+      status: proved
+    - source: "Observation 8.1 (vertex faults)"
+      lean: DenseVTSpanning.review_neighborhood_cycle_obstruction
+      module: SL_ReviewChallenge
+      status: proved
+    - source: "Observation 8.1 (vertex faults)"
+      lean: DenseVTSpanning.review_linear_fault_obstruction
+      module: SL_ReviewChallenge
+      status: proved
