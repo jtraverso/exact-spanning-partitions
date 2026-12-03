@@ -13,6 +13,7 @@ In a dense connected vertex-transitive graph, the surviving vertices after bound
 | English Lean companion | [PDF](preprints/DENSEVT/05_formalization/companion-en.pdf) · [Markdown](preprints/DENSEVT/05_formalization/companion-en.md) · [LaTeX](preprints/DENSEVT/05_formalization/companion-en.tex) |
 | Spanish Lean companion | [PDF](preprints/DENSEVT/05_formalization/companion-es.pdf) · [Markdown](preprints/DENSEVT/05_formalization/companion-es.md) · [LaTeX](preprints/DENSEVT/05_formalization/companion-es.tex) |
 | Proof archive | [Pinned Lean project](preprints/DENSEVT/05_formalization/SL-A13-X06-Lean-v1.3.zip) · [SHA-256 manifest](preprints/DENSEVT/04_integrity/SHA256SUMS) |
+| Palomar registration | [PALOMAR-2026-12-03-000114](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000114&version=1) (version 1) · [Registered Lean source](https://github.com/jtraverso/exact-spanning-partitions/tree/8fc12cf68eef164fbc8e6c527d8c42c9d50b51e5) |
 | Validation | [Edition audit](publication/AUDIT.md) · [Mathematical audit](preprints/DENSEVT/02_validation/technical-proof-audit.md) · [Source and reference audit](preprints/DENSEVT/02_validation/references-and-priority.md) |
 | Reproduction | [Commands and tools](preprints/DENSEVT/03_reproducibility/README.md) |
 
