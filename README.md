@@ -1,6 +1,6 @@
 # Exact spanning path and cycle partitions in dense vertex-transitive graphs
 
-Juan Pablo Traverso Gianini · Preprint 1.0 · December 3, 2026 · DOI [10.5281/zenodo.24787861](https://doi.org/10.5281/zenodo.24787861)
+Juan Pablo Traverso Gianini · Preprint 1.0 · December 3, 2026 · [Read on alphaXiv](https://www.alphaxiv.org/abs/2612.spanning-path-cycle-partitions) · DOI [10.5281/zenodo.24787861](https://doi.org/10.5281/zenodo.24787861)
 
 In a dense connected vertex-transitive graph, the surviving vertices after bounded vertex and edge deletions can be partitioned into paths and cycles of prescribed orders. Both ends of every path may be specified. In a bipartite graph, parity and the balance between the two parts are the only further conditions. The same preselected partition of the host supports marked cycles with exact gaps and spanning subdivisions with prescribed roots and lengths.
 
